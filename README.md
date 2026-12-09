@@ -29,6 +29,11 @@ Sur la machine qui porte le journal, avec un clone de ce dépôt :
 
 Code 1 si un fichier ancré a disparu, si sa fin a été tronquée ou réécrite, ou si une ligne a été altérée.
 
+## Incidents
+- 2026-12-09 : journal du 20 au 24 novembre 2026 perdu, le reste restauré et réancré ; la vérification contre le
+  dossier entier signale cette perte, la vérifier sans les deux manifestes qu'elle nomme :
+  [incidents/20261209-journal-perdu.md](incidents/20261209-journal-perdu.md).
+
 ## Limites
 - La branche `main` interdit le force-push et la suppression (règle du dépôt) : un ancrage poussé ne peut pas être
   effacé par la clé de déploiement. Un compte administrateur du dépôt peut lever la règle : l'historique public
