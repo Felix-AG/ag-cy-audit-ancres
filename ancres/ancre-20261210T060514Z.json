@@ -1,0 +1,4670 @@
+{
+ "version": 2,
+ "genere": "2026-12-10T06:05:14+00:00",
+ "fichiers": [],
+ "jours": [
+  {
+   "jour": "20261005",
+   "clos": 506,
+   "empreinte": "8607bf44607cc48ef90d2459b90f24bc69dcd278d02043f6f5bdb9381f44d104",
+   "ouverts": [
+    {
+     "nom": "audit-20261005T131714Z-20256.jsonl",
+     "lignes": 15,
+     "fin": "055baded65415fc1ed472a6e86052919e825cce2a322645daf97c385a3f3e1ab",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261005T132829Z-28376.jsonl",
+     "lignes": 1,
+     "fin": "41ade033bb7fd21ab604fbf99704103a26482a384bb912956e21679669752bd2",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261005T133252Z-35396.jsonl",
+     "lignes": 1,
+     "fin": "78ac7b4320cdeae96fe623faad26024b717d636d3390663e134acb5973ba609d",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261005T133827Z-16500.jsonl",
+     "lignes": 1,
+     "fin": "9ed686cf7384dd6bacb447adca865e2f2136e4adc04852641c99109e2546667d",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261005T140916Z-27952.jsonl",
+     "lignes": 1,
+     "fin": "ce342bd49c52a33666f0f9716d6b2585d46fbffb0df884164899af24941b8264",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261005T141510Z-1096.jsonl",
+     "lignes": 5,
+     "fin": "e5e228135173076a00346c778a3aff7e721032d9dc3dde2dfed698439850e28b",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261005T145804Z-1144.jsonl",
+     "lignes": 3,
+     "fin": "75c8df0147573db80c41e441126b1267feb3dab362e65895446757f5dbd058e0",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261005T152333Z-14112.jsonl",
+     "lignes": 5,
+     "fin": "3936a3235f109a33b7d4b2bcc6ab3e9545408a2876d1a7e6ec3fd6477d074fb8",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261005T152931Z-21300.jsonl",
+     "lignes": 5,
+     "fin": "339dd5d8f73f77d055d15f84a437070aa605f7ae4c7f4f6e7bf4bab5e6f14eb5",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261005T153102Z-37664.jsonl",
+     "lignes": 7,
+     "fin": "8b17ce4fd167609c8d12153e0a7aadc422463c3ad2674fb026dbca7aa0cc0d9a",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261005T153110Z-27688.jsonl",
+     "lignes": 1,
+     "fin": "fde72ca7bfbfe49bd363afcd425c5d1716cd709e898af77fa57a65248ee936db",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261005T162626Z-29672.jsonl",
+     "lignes": 3,
+     "fin": "e126cb6d3e0a25ca930061c8c3933b4b3f004dd057a1923b061c89ce147a1a63",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261005T162628Z-13244.jsonl",
+     "lignes": 1,
+     "fin": "a1ce22aa1ceb7fb4b8477982a02756769da9654ef1bab5d307358aad308de7d1",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261005T185452Z-35136.jsonl",
+     "lignes": 7,
+     "fin": "776dda65298b36e5d8f8acea989535ed8618beccb5a91ecaa7b33ca12b9b0169",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261005T191211Z-11588.jsonl",
+     "lignes": 1,
+     "fin": "628a86e913a494252bd07ed37f53f52a5273ca5b5fe3d38af2aee37dfd0fc38b",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261005T203246Z-43256.jsonl",
+     "lignes": 1,
+     "fin": "c8e9df5ab743f59e3eec59788792b698cbd45e96eaa2247e7f31fc0e36f0fe7d",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261005T204921Z-34108.jsonl",
+     "lignes": 1,
+     "fin": "35e4ea7147729ebb4df3b1c6d73c74313808e5df028524e9a408c7011c465bda",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261005T205712Z-32684.jsonl",
+     "lignes": 7,
+     "fin": "6fc1a987a43e5f13e806fcf5f6cbf183251651f7ccb27573ac94311331a3c660",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261005T210011Z-14248.jsonl",
+     "lignes": 7,
+     "fin": "b1764302c3db912ee147b67762b87a2f516d7f47d5117fcc67df4f5192a6ae0b",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261005T211225Z-43268.jsonl",
+     "lignes": 1,
+     "fin": "29f9a3b36752a698c26b4024343b280c283023c2756a33c81ec0fd812d153468",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261005T211233Z-14812.jsonl",
+     "lignes": 1,
+     "fin": "6395e65e6439a36918b224b03841e5a4411fee8457c4c43606ca3275dcfc9f89",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261005T215824Z-25460.jsonl",
+     "lignes": 1,
+     "fin": "b803a4944ffd459bb9f4b34b9b02749e910cf86c0b15aced05e2c4c39bdd9122",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261005T221919Z-32108.jsonl",
+     "lignes": 1,
+     "fin": "3f369efbc3b7ec95c018093a5ad1c8e3b6a0fcbce4fd59c1425661cb6f69b6ab",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261005T235408Z-36340.jsonl",
+     "lignes": 11,
+     "fin": "6ca871dde47bb39c6b6ff342dc7a9d21e85dd111aebba614dc80b61a0a59467e",
+     "stop": false
+    }
+   ]
+  },
+  {
+   "jour": "20261006",
+   "clos": 967,
+   "empreinte": "8ed066449f10d6976921ecce49c03022bf65c0b40824b70059c76a97c63f25e6",
+   "ouverts": [
+    {
+     "nom": "audit-20261006T000407Z-11780.jsonl",
+     "lignes": 23,
+     "fin": "5844168ac0c485644d499ff384ec58dd927c0e166b390acda7e016f9601d739d",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261006T004948Z-25320.jsonl",
+     "lignes": 7,
+     "fin": "b3a7e5192d7743fb2a1dbb1ce0ae9aff9fcafec3e8b7f9a489bc5077af6c6607",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261006T005609Z-44372.jsonl",
+     "lignes": 7,
+     "fin": "96dfbb54dc2e294dedbb8f20a591da4271e27697c208cb10cbfa8a91b78dfa83",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261006T012404Z-22036.jsonl",
+     "lignes": 1,
+     "fin": "665fac924b4669756aa9c1a7b4b98b4ab27a77f193029fb5578ba4cb84e65393",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261006T012709Z-44200.jsonl",
+     "lignes": 13,
+     "fin": "e470366342467cc6e00f6c349e11bbe548a55a19f8018df718e37d3fe2f018b3",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261006T015439Z-30220.jsonl",
+     "lignes": 1,
+     "fin": "8162ded8137462a077f5eaa6ee1b98ab75cf905d2b309416c41d119ea5877d5d",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261006T020656Z-37904.jsonl",
+     "lignes": 17,
+     "fin": "a1d61b7248ff30d94edc324b271626ac976aa6a668ca117e63bcb1bdafd41ea6",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261006T063655Z-32636.jsonl",
+     "lignes": 9,
+     "fin": "6ca781a16970dc3cacd2aca91ae8575294611035f39c6551dd139e0f9f3b24f7",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261006T074144Z-27000.jsonl",
+     "lignes": 7,
+     "fin": "f653448777078109710fea31b6539ab927cd5b580fe2a57e523168b7748ed02e",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261006T081135Z-10952.jsonl",
+     "lignes": 1,
+     "fin": "755cf1440d980cd343cfe6a5ac34ff53a93835f0dbdee3611009950940633162",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261006T085237Z-10696.jsonl",
+     "lignes": 33,
+     "fin": "ad71b5f2c532aee7f4fe285a5a755ed04980c66b16506595c8c0534137861ea5",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261006T211603Z-7984.jsonl",
+     "lignes": 1,
+     "fin": "db2d3363be6235bcd59fb732e242a4ec24330c7852ba5e9c02abea4adf76fe92",
+     "stop": false
+    }
+   ]
+  },
+  {
+   "jour": "20261007",
+   "clos": 1320,
+   "empreinte": "a90ecb40c55ca6076ab54ac383c654e600da10b6c19f792635fda33a0019e501",
+   "ouverts": [
+    {
+     "nom": "audit-20261007T090022Z-21728.jsonl",
+     "lignes": 5,
+     "fin": "ca35336f871d0fa472d58db6fff265acf7e27e0722f96b31b5a979a84ed04301",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261007T094151Z-45764.jsonl",
+     "lignes": 33,
+     "fin": "09040065a0c1f11965146b9ddff556d145b458cd03a4b72b3e4f4e72eaffc9fa",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261007T095944Z-26096.jsonl",
+     "lignes": 43,
+     "fin": "8f839fb4f93c80589018b69fa61d79e65c417d56c9d81f1a041f054453343c8e",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261007T115339Z-15300.jsonl",
+     "lignes": 1,
+     "fin": "80d37a48a7a1244428f380ea326cb60acc383dd102e41766a9a07715190590e3",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261007T115341Z-32512.jsonl",
+     "lignes": 1,
+     "fin": "8cd2add7717e2d4298a02765f8597b1fe63b5b4f9a3f919f151b7191d60844fb",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261007T115342Z-11512.jsonl",
+     "lignes": 1,
+     "fin": "a1d579fd9350a664fb70086eb6b9feb59d0f4efa83aa9138957b625558a73f66",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261007T122026Z-4732.jsonl",
+     "lignes": 9,
+     "fin": "9c07c26a3e66f75d2749ec44d0e466f171ea6391b1b064be9cea4531117a4b84",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261007T133527Z-9516.jsonl",
+     "lignes": 7,
+     "fin": "0e0dd8b1c25222ee9f8ca2695ab70c69855974939daf47d82cf22beaded7a77e",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261007T134002Z-2928.jsonl",
+     "lignes": 41,
+     "fin": "8ca0550ec2245a1a3946246f95123e23d3c7d0b4e67e5f1b8e068027bf795158",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261007T140822Z-7160.jsonl",
+     "lignes": 143,
+     "fin": "37641d4ac715b67eb818a12c9d17cf453b2d430d2b9811bd12e40e8da2f2bde7",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261007T195208Z-21868.jsonl",
+     "lignes": 9,
+     "fin": "01b6ac0b039bf33f1563697f3c574ed725b788e960f62fb6c9e0dbb191b99d30",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261007T195307Z-24508.jsonl",
+     "lignes": 7,
+     "fin": "62bd4d9ff05e1795064f2b0cb2512d4675843ce3c3de7bd2047aa51b624c6070",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261007T204920Z-33248.jsonl",
+     "lignes": 7,
+     "fin": "2c127f3796de1e4e8d5f0097940594eb2673d44bb4c4325e071963cd02812d19",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261007T205030Z-44088.jsonl",
+     "lignes": 7,
+     "fin": "1944133eac994b33d12467b0642bd3ab52b5f15c6d33d502227c47deb857e356",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261007T210430Z-13048.jsonl",
+     "lignes": 5,
+     "fin": "debcd2010b9061c75bbe7b4b8a8276be655e72f4243b212d32715677dcd14f20",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261007T210523Z-9852.jsonl",
+     "lignes": 7,
+     "fin": "e62b3a1fe9003cd7554d29e86e6225e1c72072ce0540a2439ad932945a715d13",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261007T214352Z-2552.jsonl",
+     "lignes": 7,
+     "fin": "a398324b4e66e192b23224fef36ef3b9a79f0b1a6d573a2311264d13c847d812",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261007T225436Z-19892.jsonl",
+     "lignes": 5,
+     "fin": "0b3f90552f6014b8cb02534a987cf897f1c52310efa379866e9d285a3d5d60df",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261007T230519Z-22144.jsonl",
+     "lignes": 5,
+     "fin": "1f3b5ab056f525295dd00a81c123cbf9d9e1404c31c83dcb25684397b1628c1d",
+     "stop": false
+    }
+   ]
+  },
+  {
+   "jour": "20261008",
+   "clos": 1674,
+   "empreinte": "c45ed836df1119ee7f309c2767f5dd4b7483f0cffa47b97c66d1865894c5a842",
+   "ouverts": [
+    {
+     "nom": "audit-20261008T003752Z-38936.jsonl",
+     "lignes": 5,
+     "fin": "7d4f855649f92d25d0aa3033fa254613d5c207bd5d4ece1f625fc40de33008d8",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261008T011932Z-36276.jsonl",
+     "lignes": 9,
+     "fin": "da261c7265e769d2ec7948449dd4cabd005c3f9ae48ba6ff4f750cd2f8b979df",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261008T012609Z-20376.jsonl",
+     "lignes": 26,
+     "fin": "19a30430a47ffeb9805a3f5be25ac20637bf418c890e069c7a7ec5b4444e3011",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261008T075634Z-32796.jsonl",
+     "lignes": 124,
+     "fin": "af9a779877873153b3a82459c94e0ab56ee5cbdbf795fc3a72f4db9691679b84",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261008T130223Z-37492.jsonl",
+     "lignes": 11,
+     "fin": "b19b806336a6d2717fa081603e4746a8811ee54c55b8d4139afd3c3153dabdaa",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261008T154508Z-3168.jsonl",
+     "lignes": 13,
+     "fin": "8efeac35e32b8070856b5151ae46c0223899e27de63f3161aa00d4c0eb72c750",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261008T154612Z-31868.jsonl",
+     "lignes": 101,
+     "fin": "90255615b8ae139b04d84da83be53afaf7a303fbd1584182171f754026544a4c",
+     "stop": false
+    }
+   ]
+  },
+  {
+   "jour": "20261009",
+   "clos": 271,
+   "empreinte": "b731bf4151bd077c514cdb1267ee378d066b3e085108b1c05daa16d4ba9f2398",
+   "ouverts": [
+    {
+     "nom": "audit-20261009T080208Z-37532.jsonl",
+     "lignes": 357,
+     "fin": "87548f30087cb8ac085cc94a111c833303498d5f73fdc99bbd9c315f79d6cf6b",
+     "stop": false
+    }
+   ]
+  },
+  {
+   "jour": "20261010",
+   "clos": 37,
+   "empreinte": "9835e4bf10fe09da734d82b7240c775d4d9f2ace56c1de131987466b19bf3349",
+   "ouverts": [
+    {
+     "nom": "audit-20261010T014652Z-26768.jsonl",
+     "lignes": 5,
+     "fin": "e1821cfd24ccdb3340ebaffee1b07ef5a88e0f64cb0130d63b52dcc86fcdef95",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261010T015210Z-20276.jsonl",
+     "lignes": 51,
+     "fin": "28fe80a29f1f54b7d7623a018d88f597016854d4aa53a197d73a253d0632f71d",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261010T023923Z-40332.jsonl",
+     "lignes": 49,
+     "fin": "592beb34b43194f47a511860b959985e7bf9121ec6eb5236dec779126229a764",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261010T030109Z-3492.jsonl",
+     "lignes": 9,
+     "fin": "c200446d5e798e8577635dadadd6fb4e23b28be190838b8cc1c6557f2223b43f",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261010T112314Z-15352.jsonl",
+     "lignes": 119,
+     "fin": "ce792c5e5d954a1348e98eea1dc362729e82a3a413e4c15aec4642f7fb622e2e",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261010T210230Z-25860.jsonl",
+     "lignes": 59,
+     "fin": "91073104c2c5473a8742bacaadb58936227d1a1e3a39b924f6626bf8c6e7bfac",
+     "stop": false
+    }
+   ]
+  },
+  {
+   "jour": "20261011",
+   "clos": 261,
+   "empreinte": "7ac928e187a262da224f9eb02b92ec867badbdc53d8f7cc0048a4a08a1fa3711",
+   "ouverts": [
+    {
+     "nom": "audit-20261011T075216Z-1792.jsonl",
+     "lignes": 213,
+     "fin": "66f432e2a60c62ca3fbddc50b002555431632410cfab7a8f125d9ead0f3a0ca6",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261011T123659Z-27800.jsonl",
+     "lignes": 5,
+     "fin": "3c2d3508923c674341ead3607dee342988991dd6051ede6e530b621b39878ed5",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261011T165655Z-25692.jsonl",
+     "lignes": 35,
+     "fin": "3615ac3d13290209541c141e9319093a532acc125465e7745fc9692876f24f6a",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261011T172339Z-1792.jsonl",
+     "lignes": 5,
+     "fin": "a4d2ee9a13e0635ff993f0754b5b10365c07097e9496cbca10656fe63ba61533",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261011T191635Z-29628.jsonl",
+     "lignes": 65,
+     "fin": "918dd3a0f2250656515020f8e70bc009f8f85a63f9d90a4bf6c6ce22a9d2e0d4",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261011T203506Z-10904.jsonl",
+     "lignes": 399,
+     "fin": "c9bec41ab065dbcd644ba99321af42071ec7011476ee6a650ae566d54bf6bc68",
+     "stop": false
+    }
+   ]
+  },
+  {
+   "jour": "20261012",
+   "clos": 453,
+   "empreinte": "9379593785c4e3ee7ea95700500f1fe046521e73a1e14bf2fdcd77d5fd3aa1d9",
+   "ouverts": [
+    {
+     "nom": "audit-20261012T011841Z-16612.jsonl",
+     "lignes": 11,
+     "fin": "12fdadec6b8a203782f5391a4ca18947bf193890a2e47d33e6eb58f206cb3097",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261012T065613Z-30072.jsonl",
+     "lignes": 17,
+     "fin": "48c0d3f1c57d5ad802dfe6d229c2b83783503e889628727a0dc481762d0786ad",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261012T074011Z-29964.jsonl",
+     "lignes": 11,
+     "fin": "3bb92dae53cdf310d983c456aca0c503f21efa4ba5829807543bb46898b05ea9",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261012T082530Z-20692.jsonl",
+     "lignes": 33,
+     "fin": "12890044eb9806a006e5772f82ef105e72dc5848866a34081a8a6a0f2219f687",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261012T100518Z-25732.jsonl",
+     "lignes": 1,
+     "fin": "add3155ea6c954a77e82eb34b5b141b0747e75aabc879d525eefa4e486fdf579",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261012T100518Z-29860.jsonl",
+     "lignes": 3,
+     "fin": "c1477e650f5ccd0b55904144f3fc895c05ab8fd2978ba28ef80e06d53939a3b0",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261012T111044Z-28748.jsonl",
+     "lignes": 17,
+     "fin": "06d9454b616148359ec2339bd3b3231ff1babaa604d33245701e83525d609b80",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261012T122356Z-1800.jsonl",
+     "lignes": 95,
+     "fin": "e2a430dff9be86489ce88bd388aac67cc7e8983db27de56b33cd1ddf33386881",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261012T154908Z-31352.jsonl",
+     "lignes": 3715,
+     "fin": "6edba80b774f86389f0f352914cbe1a7769f5763cc94f48d17cbbd8be72b1e09",
+     "stop": false
+    }
+   ]
+  },
+  {
+   "jour": "20261013",
+   "clos": 28,
+   "empreinte": "3863a99d7ce3867f6f8323081f38df5b01b302f3541580c4c5858ff756df8c91",
+   "ouverts": [
+    {
+     "nom": "audit-20261013T065757Z-12200.jsonl",
+     "lignes": 5547,
+     "fin": "f37b761ffa6bf432c222fa2375adffa9667515450aac168b7ad2693aff2f83a6",
+     "stop": false
+    }
+   ]
+  },
+  {
+   "jour": "20261014",
+   "clos": 1161,
+   "empreinte": "cbca221ecf1f41563da3865297dac97c2955307f73a177142467d17a1258037d",
+   "ouverts": [
+    {
+     "nom": "audit-20261014T000734Z-4260.jsonl",
+     "lignes": 163,
+     "fin": "928812edeceacbae6ae086594024faa18e200887d4cf51f9e9a7f4ee084df6d3",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261014T003952Z-19744.jsonl",
+     "lignes": 109,
+     "fin": "5e75e3d15b7d8a8fb8b28878cd8177d780ed5d4d6c9efd07230b4f3eb46937c2",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261014T005602Z-31792.jsonl",
+     "lignes": 986,
+     "fin": "595a4839f4aad9a24282aa837adbde3ff11658e4c2c6bb76698a6c2e4faa3f08",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261014T072318Z-308.jsonl",
+     "lignes": 385,
+     "fin": "cea08f9f158c90f5a0c0be6388c926e72746c38e26584ead2b6237032ad0f8d0",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261014T081627Z-18380.jsonl",
+     "lignes": 713,
+     "fin": "ace76a87776cdf8f6fdf5311741228e9116527fb5ec9b677549ee0ccf9128088",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261014T100646Z-29260.jsonl",
+     "lignes": 1,
+     "fin": "ed56ddef3a7ac9e969f98055bd32ced9f02284f17995f95ee9de1f95fbbbc493",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261014T100648Z-5660.jsonl",
+     "lignes": 1,
+     "fin": "f00fb78e0f921728f64464df4e6a1761c21e4aa3afcfcb1019c2952a014a5d94",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261014T111546Z-21048.jsonl",
+     "lignes": 10560,
+     "fin": "dfbd9912764b0d84e5e2efca3a46ed1150dcd8443a4157fe4fcd14787947fb63",
+     "stop": false
+    }
+   ]
+  },
+  {
+   "jour": "20261015",
+   "clos": 1916,
+   "empreinte": "54b5bf53e722abd224c5cc2555523170739a7763acb29e65c00b5a50e9a6c92d",
+   "ouverts": [
+    {
+     "nom": "audit-20261015T073133Z-19868.jsonl",
+     "lignes": 1869,
+     "fin": "388e40a70cb9c6d445861114a53da96062b10d68fedec229cd2b625ba05a115a",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261015T123651Z-19556.jsonl",
+     "lignes": 27,
+     "fin": "2f91852c276ab97946f2ff8efd07c87e428bd89296fc4a2dc8639eb02a428572",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261015T123707Z-31212.jsonl",
+     "lignes": 7,
+     "fin": "278912487480933b7438d237cdb460b6509e4826a0af07772991a855b5ffef29",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261015T123903Z-19880.jsonl",
+     "lignes": 51,
+     "fin": "0f94120ff951470b9daa776b35c9bc13c8dccea38980c040e58d8d85a2886944",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261015T124736Z-26000.jsonl",
+     "lignes": 11,
+     "fin": "65e89e3a65648b71ae02d41383457ec9a1c6142ba92803ac63aae4cac1e633ee",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261015T124746Z-22940.jsonl",
+     "lignes": 5,
+     "fin": "e60a573db4943cf023ec104fed2939fd82e1d519f307480286b14adbbb888a29",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261015T124746Z-24752.jsonl",
+     "lignes": 7,
+     "fin": "fe38bad1547c18a731002c44988862536d28d3a691f63a4d5f199dac4d87ce0e",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261015T132736Z-16132.jsonl",
+     "lignes": 938,
+     "fin": "7f5685b33029c023e8b7beac80e6a03472a03e696ca7f4b221cb652bac4a7e61",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261015T172858Z-11376.jsonl",
+     "lignes": 3,
+     "fin": "7924c298e969889a3809001dcb4cf8ab2426f272c62817fdc8e076c36549e296",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261015T192000Z-13992.jsonl",
+     "lignes": 3,
+     "fin": "4143a9fa32b6eb7cc8b4e536b505ab1334948ee57538ac66e674ae40cba27b25",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261015T192748Z-21460.jsonl",
+     "lignes": 5,
+     "fin": "bb8b65b263fa60657ad96e95e7d9d574ad544d44196176673ad45099bdc96547",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261015T193001Z-3264.jsonl",
+     "lignes": 9,
+     "fin": "a14220ddcc0f8e59f1c870ebc04682d306d73f4803ca0feb5ff569ae46492da9",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261015T193126Z-8344.jsonl",
+     "lignes": 9,
+     "fin": "b295ffaa76537b6eccef3f3af68fd3bab14992452a5ea8aea60c411ca2ccfe5a",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261015T193639Z-24288.jsonl",
+     "lignes": 449,
+     "fin": "7775cdd3c9b555122a968c79d3707064a520344ac6e498175822527785a3b6df",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261015T213733Z-4740.jsonl",
+     "lignes": 425,
+     "fin": "4d57c99187038314937fce1385d79b9427348f36e32923875228493641c105e5",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261015T214334Z-4052.jsonl",
+     "lignes": 7,
+     "fin": "c5978bdf2b101bdb6d4e85b7cf99f183ca11fd41fd10202ce1ad720c2806823e",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261015T222944Z-11084.jsonl",
+     "lignes": 9,
+     "fin": "3d5da8c662c1b519948c6cd78b8e051088fd86a96c22cb79c9b0440383e6d77b",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261015T222945Z-30456.jsonl",
+     "lignes": 9,
+     "fin": "ebee1718c4e62d8b4a52e3c0800742abe27cd29c46eb46496e48aff44d03214e",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261015T225339Z-8820.jsonl",
+     "lignes": 3,
+     "fin": "d5bbe8a78af7f799d5f9a6d619dd9616a10552c08e45a3fd296fe10739fe43d9",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261015T225340Z-16560.jsonl",
+     "lignes": 2,
+     "fin": "f74211c3bbb93b3574caef21945b24b87227f157f0a6189935ec423df0fe9dff",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261015T231929Z-10920.jsonl",
+     "lignes": 55,
+     "fin": "81caeee4810e216d4be4fd7007ec0b7673965f7966f17e94ef546f7bfb86fb2b",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261015T232254Z-22608.jsonl",
+     "lignes": 11,
+     "fin": "ebe638866238bf35eb7b28f826d55557e4f5d0bd566ed1ee870344daa5233e2d",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261015T232312Z-25740.jsonl",
+     "lignes": 1,
+     "fin": "db4fd68976d413585ea8471fd020fa0d62438a5ed53194ce9f6784c21a96d0b7",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261015T233424Z-29196.jsonl",
+     "lignes": 297,
+     "fin": "0f52104bd23b5017824c2973062e42064f0a86dc97b9c416e364959b01915640",
+     "stop": false
+    }
+   ]
+  },
+  {
+   "jour": "20261016",
+   "clos": 38,
+   "empreinte": "20565b1ab69a41eb493cd7823762e2181550a9b1f17b8b27d0ebbab7f6cf30c4",
+   "ouverts": [
+    {
+     "nom": "audit-20261016T000210Z-11176.jsonl",
+     "lignes": 1,
+     "fin": "11597950df092ba89965e61010c1e8786f511f4906eb20d80e79fff57b75f30e",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261016T004100Z-19312.jsonl",
+     "lignes": 47,
+     "fin": "210a7e67968bdb9544f8b260d727faa652f6e183507d5c1995adec30f1689a5f",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261016T004751Z-27244.jsonl",
+     "lignes": 243,
+     "fin": "df0799c5c92c6698524f98bb93500e200d416742d9411b5c2e916906715623de",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261016T011531Z-25044.jsonl",
+     "lignes": 1210,
+     "fin": "c12eda9dc85d31d4d9c3f09faa8d1bf700ebbe50025c1eef8986598db577fea3",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261016T062407Z-28484.jsonl",
+     "lignes": 5,
+     "fin": "3f7024a115567eb98c57154470c0e2d15ba7921b41ea8fa39bfae82cc7b9b2d6",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261016T062541Z-29364.jsonl",
+     "lignes": 219,
+     "fin": "55ceba0d456a74a51432f6d2939ce0bbb9dda1f59476cf91907f44c98331ad17",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261016T072034Z-5100.jsonl",
+     "lignes": 51,
+     "fin": "1d626a749c8a8eb2c4dfe1947be603aa9193b703692f664c35c093c5e9626d40",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261016T072514Z-25320.jsonl",
+     "lignes": 167,
+     "fin": "532efc9921f1b310c9219b8b291ca350fd55d3ebe59cbcae6363fd1445e9de66",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261016T080643Z-8028.jsonl",
+     "lignes": 181,
+     "fin": "441c5f0d564bd4d403d55fd82db276389728ccdc488501bf04c8fa7d316fac61",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261016T084617Z-32164.jsonl",
+     "lignes": 515,
+     "fin": "d2280de9fe14b3f37c62a4850220080bbc3102dd4ab705cdc42bf35fdeca4451",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261016T104454Z-29204.jsonl",
+     "lignes": 35,
+     "fin": "833da2cfd3ecf5fa8c676ba89ff293ec8b11f708c27312195bc1bc20d7650210",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261016T105205Z-20736.jsonl",
+     "lignes": 125,
+     "fin": "4e6287955f62ad7102223b70c0380497f8c3aabd3b3a09eb3e2e5848967b0935",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261016T112232Z-2112.jsonl",
+     "lignes": 4319,
+     "fin": "cfedf3870809d107f5607c98904145d74adb34c9970dab095c3abd6a4a50cf49",
+     "stop": false
+    }
+   ]
+  },
+  {
+   "jour": "20261017",
+   "clos": 341,
+   "empreinte": "73f9e3cbcef1cfef5a377c39f41b6f34a23eb0b0e9b8137cd2fe7ba3591eab61",
+   "ouverts": [
+    {
+     "nom": "audit-20261017T072000Z-7704.jsonl",
+     "lignes": 213,
+     "fin": "c9047305748e65866aa47012344e2ab9e1d85552c5352e14e659bba6adcd66c4",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261017T080603Z-5224.jsonl",
+     "lignes": 3201,
+     "fin": "712f2430c2d55969db67559b7947eac0785c4ec3346b7c869c4f300a801f39a0",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261017T234641Z-34764.jsonl",
+     "lignes": 4281,
+     "fin": "e2d614cbcad926729b877a4a404aa2f4e5dcace1c7b480c7ac0a33ddf0ce4eb1",
+     "stop": false
+    }
+   ]
+  },
+  {
+   "jour": "20261018",
+   "clos": 366,
+   "empreinte": "96a367d70a124eccebe8cad1b865d88c9c942ef4b7f54af604d82d71e9f9d66f",
+   "ouverts": [
+    {
+     "nom": "audit-20261018T165802Z-13272.jsonl",
+     "lignes": 733,
+     "fin": "793327b120d9852a678e5f3638ff4781ea0ef344f784abefe885f0b07bc6a257",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261018T194739Z-26268.jsonl",
+     "lignes": 1399,
+     "fin": "861a3baf39074917a20ebe0e6ab290f77f5d9f50d06c61ba4242d05bd831d826",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261018T232046Z-31060.jsonl",
+     "lignes": 15,
+     "fin": "870fd1b989d1845c9f1792cf5363e3168a00bcf42175cbf739def31334d1778f",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261018T232054Z-30128.jsonl",
+     "lignes": 11,
+     "fin": "9898279de9a07e9797d38a8be0a2fa8f78cf4d5ff7a91bd39bed2559167bb2a9",
+     "stop": false
+    }
+   ]
+  },
+  {
+   "jour": "20261019",
+   "clos": 0,
+   "empreinte": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+   "ouverts": [
+    {
+     "nom": "audit-20261019T073853Z-36876.jsonl",
+     "lignes": 4731,
+     "fin": "11aba5fabee9ef9a52b2cf9f3ba44a47faf55712489595f4c694fc3efcce7b3a",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261019T081254Z-17416.jsonl",
+     "lignes": 1,
+     "fin": "df6224a44ecf04bac2d2ecb85c9c72a0e44cc1edf751de8e0dc5a2846d7316ef",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261019T081255Z-25020.jsonl",
+     "lignes": 1,
+     "fin": "6ba9f1137a82baac1dd211d6ecf54133cdabbcf007e7e27aaa7f6d8c01551025",
+     "stop": false
+    }
+   ]
+  },
+  {
+   "jour": "20261020",
+   "clos": 511,
+   "empreinte": "3bee8b9487243652c3a3a2ad5d823074c8fc181cf0fd4d3ab49d1075e55095d2",
+   "ouverts": [
+    {
+     "nom": "audit-20261020T055945Z-14160.jsonl",
+     "lignes": 3,
+     "fin": "94ba3280457a27382f57654e51b5bb4c48f2edd893beb1fbd6ff38d98869da73",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261020T061140Z-22440.jsonl",
+     "lignes": 915,
+     "fin": "db624d102e3cc9fecdad0a4e5f83a33ba3f30f61a602546b18328c67af79cd36",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261020T091017Z-12828.jsonl",
+     "lignes": 3337,
+     "fin": "9d9b4d563f411e4b86f24784f4109fb4f8f8be7fc649ae0e3c5dede278d87aa7",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261020T091155Z-23100.jsonl",
+     "lignes": 7,
+     "fin": "79d6266632aed7c9653ae2e383982d91294b1761489325710a0da90cf3f68351",
+     "stop": false
+    }
+   ]
+  },
+  {
+   "jour": "20261021",
+   "clos": 0,
+   "empreinte": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+   "ouverts": [
+    {
+     "nom": "audit-20261021T052633Z-22020.jsonl",
+     "lignes": 1943,
+     "fin": "d5d66b9c7ab9076db30b30f848207b1aec08960a614b036dd3bf7b0b7a805552",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261021T101550Z-5440.jsonl",
+     "lignes": 6995,
+     "fin": "565d80135cffddaaf461d0a921d818477f530c8530c973644c51e79a0377cceb",
+     "stop": false
+    }
+   ]
+  },
+  {
+   "jour": "20261022",
+   "clos": 24,
+   "empreinte": "d0106f5b71d57db2b46d74a3bedf430124f1667a5e857a9fd19b659248c52442",
+   "ouverts": [
+    {
+     "nom": "audit-20261022T070350Z-4580.jsonl",
+     "lignes": 587,
+     "fin": "d3cc0f9e122f939a2ba499f4e75bc4cb376c5a27c1401cf74d61c07e016123dd",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261022T083732Z-30344.jsonl",
+     "lignes": 109,
+     "fin": "ceadc1d841b8ace9537ec7fa2330f8ceb3a71f2196907530dfdd501771be83e8",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261022T090309Z-28816.jsonl",
+     "lignes": 369,
+     "fin": "71a5d85b28b129334b7f6d5a15f89f2924cbff4e53f7463f4c1aadb194fbdfcd",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261022T101032Z-28512.jsonl",
+     "lignes": 73,
+     "fin": "e2a8666bb59d9c719e6c152f1eeeec701870ac4834ea743e47128ab9c3450ad4",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261022T102951Z-28976.jsonl",
+     "lignes": 2811,
+     "fin": "c961e9ee26a0fb451e55409bc7890c72abe48784b6fd6754f1a80bbd22b936bc",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261022T203658Z-8608.jsonl",
+     "lignes": 187,
+     "fin": "8d234728c5d89334ee572a018416536add388b423791bd9c21fc7fa2105af233",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261022T211114Z-20324.jsonl",
+     "lignes": 2439,
+     "fin": "a34c75f5eaea548618397c9fbdddfaa9b47bde3c2f67a01caeb056361bdf54f7",
+     "stop": false
+    }
+   ]
+  },
+  {
+   "jour": "20261023",
+   "clos": 97,
+   "empreinte": "8ab4fe6680eebc7d83674ab049669f573adeeca3bb834c2d0f074e07d1872e2e",
+   "ouverts": [
+    {
+     "nom": "audit-20261023T094039Z-30032.jsonl",
+     "lignes": 711,
+     "fin": "3e8bef347a8ea36f6765da56370646d207b4862141f1e11a758cc1bdc50e2386",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261023T122934Z-16656.jsonl",
+     "lignes": 539,
+     "fin": "a3443d06cdabe42d202ad80cadf94249d608de7c69502f24cc2a825db37b1714",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261023T134702Z-23136.jsonl",
+     "lignes": 375,
+     "fin": "8fb92d41bacab55f065a0048c4998095a32f56bf807dc35011e5a6d00c19ac1f",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261023T145017Z-28696.jsonl",
+     "lignes": 3515,
+     "fin": "c22a249b80c405c33158a8662b4e15955b3aa6b45ba13aa366a4e569e994a9f7",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261023T164129Z-29456.jsonl",
+     "lignes": 1,
+     "fin": "5bc62d04c9a0da8f5caccc5e678eda68eafcf8b619a20e1ed034fac76611cd66",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261023T164134Z-10468.jsonl",
+     "lignes": 1,
+     "fin": "497058870065ef0edca9d9cc294ea4463c7d751b9776c55eec96789ab5aa20c8",
+     "stop": false
+    }
+   ]
+  },
+  {
+   "jour": "20261024",
+   "clos": 72,
+   "empreinte": "45b70e325294e1b7190317394adc5ee361bc5266e1b27f33aea846204ff73f55",
+   "ouverts": [
+    {
+     "nom": "audit-20261024T110406Z-4240.jsonl",
+     "lignes": 5247,
+     "fin": "0095488746af93ba70a87b1e68837582309a04ef73f4bb0c076d39032a9c6762",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261024T184855Z-29680.jsonl",
+     "lignes": 3,
+     "fin": "b6d4a01ca3bd221630304065f7a085db4c35747fafbdf9e49150d6e25c664aca",
+     "stop": false
+    }
+   ]
+  },
+  {
+   "jour": "20261025",
+   "clos": 6,
+   "empreinte": "c0210dbc1dd973e8e7d8ae686dc52e9d265b5babe61d8d6abbea6f655ab3d612",
+   "ouverts": [
+    {
+     "nom": "audit-20261025T173122Z-20056.jsonl",
+     "lignes": 9282,
+     "fin": "4be6fe31d8d5492cc625798a8ad83a450c010216027a8ce2af71ec563b0d6d4e",
+     "stop": false
+    }
+   ]
+  },
+  {
+   "jour": "20261026",
+   "clos": 20,
+   "empreinte": "8e541c2a43b4a3afec219068eaf099eb4578328037ea777b6a3417b1da6e158a",
+   "ouverts": []
+  },
+  {
+   "jour": "20261027",
+   "clos": 0,
+   "empreinte": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+   "ouverts": [
+    {
+     "nom": "audit-20261027T065005Z-8696.jsonl",
+     "lignes": 8,
+     "fin": "d3a3f12c190a6674e8ff182bd7f406c9606e3e46974a22e2fcdaf8597f603f48",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261027T065150Z-24088.jsonl",
+     "lignes": 1233,
+     "fin": "e4176d7d68208a091b6e7024408a31b23c063a56d323665cea667fa7024a6d32",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261027T094331Z-26040.jsonl",
+     "lignes": 3703,
+     "fin": "590791813b1593ca32970ae237982f321a06a8767cd46785acbf08174e0c0361",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261027T191436Z-27916.jsonl",
+     "lignes": 10091,
+     "fin": "7a8caa7b16f615a2f3c67aff5ac4167d68a8aea62d697493abb1543ec569291c",
+     "stop": false
+    }
+   ]
+  },
+  {
+   "jour": "20261029",
+   "clos": 634,
+   "empreinte": "233a80136711026061367806d7cd8ce61e7934981f45d276987fe3e16e1a2acd",
+   "ouverts": [
+    {
+     "nom": "audit-20261029T093937Z-15332.jsonl",
+     "lignes": 191,
+     "fin": "e8d90d2141c15522c0af20670b2fdfacaf4a1259735400ad51092b884fdd871c",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261029T100517Z-2648.jsonl",
+     "lignes": 1,
+     "fin": "4d4e1917c59f9bb5f783e3eb6b91dda7913bda39f6151a7e0244001059a7ca0c",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261029T100626Z-22308.jsonl",
+     "lignes": 1753,
+     "fin": "e7337c04a042fa9d8ca9810b1c2f67d94df2c234a007fe67d6827721c921f3b9",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261029T153933Z-13488.jsonl",
+     "lignes": 3215,
+     "fin": "04cb9cbc834217a832b9e0762d3123aa5f094c1b2ec2e575c24c336fbeefadff",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261029T204442Z-19760.jsonl",
+     "lignes": 1427,
+     "fin": "03d8467a7825bfbf82e0b76838f964eec11b0fdc3b726089ea9b05611488bad2",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261029T223545Z-3320.jsonl",
+     "lignes": 7305,
+     "fin": "8d65823709a7b355e14193a9c70ca3c3945e9a6cce49ffe4647a0c1fc4a5e43b",
+     "stop": false
+    }
+   ]
+  },
+  {
+   "jour": "20261030",
+   "clos": 54,
+   "empreinte": "e4065518d456b11f06917f5f482a13f41ce68ae99749167939f4027470da653e",
+   "ouverts": [
+    {
+     "nom": "audit-20261030T071337Z-9660.jsonl",
+     "lignes": 12419,
+     "fin": "0e3c654f1e50426d5d023a3387b07846912527d4534809c3802a7cf7a079c55d",
+     "stop": false
+    }
+   ]
+  },
+  {
+   "jour": "20261031",
+   "clos": 0,
+   "empreinte": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+   "ouverts": [
+    {
+     "nom": "audit-20261031T132732Z-8268.jsonl",
+     "lignes": 9199,
+     "fin": "a73c77b916c176ea536581736d784769b30a33717602420abbff6d35963fca83",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261031T235400Z-14880.jsonl",
+     "lignes": 9393,
+     "fin": "0cc826d432474da64f7ad92e16af4248591a6fad92a6b0e5bf09c9d032071edf",
+     "stop": false
+    }
+   ]
+  },
+  {
+   "jour": "20261101",
+   "clos": 32,
+   "empreinte": "3115ad20c0751d31b0b9ad7901f203ee67d57d5c3d70f776fd62f84d46025e5b",
+   "ouverts": [
+    {
+     "nom": "audit-20261101T180322Z-5200.jsonl",
+     "lignes": 815,
+     "fin": "7841c9fc909a0d80b356d5440dff478573dffb4961ce715c5650d2bcc1ff66cb",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261101T184858Z-28872.jsonl",
+     "lignes": 1407,
+     "fin": "2d5e7b15cdeec0eebedf0b3dd40a9d33376ed357fa3f97c64ac86420ef0e1f50",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261101T185032Z-20380.jsonl",
+     "lignes": 7,
+     "fin": "a1f356868b7e1a402e01708937b71824bcae8523f92858dfa751e7318a2d232e",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261101T200809Z-26452.jsonl",
+     "lignes": 331,
+     "fin": "cc343689f47acab4fe27dbfaf56ae3db68930d7c52536d16e7bd5ba41898aee5",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261101T201840Z-20920.jsonl",
+     "lignes": 881,
+     "fin": "4b5c24fddf98a6c6ce4562a1b928bc36e78456a17702e9cf0d15d55d94484e91",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261101T210349Z-5124.jsonl",
+     "lignes": 631,
+     "fin": "e228c1222a65d2fa68cca1e04efde2fdc14290ed696b75081e804284530b4669",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261101T210859Z-28072.jsonl",
+     "lignes": 787,
+     "fin": "f48c4d18838bf43fcfdddd137e15f5cd740414de16622d8b1b0a27c02a8deb93",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261101T215203Z-25696.jsonl",
+     "lignes": 27159,
+     "fin": "04642ac31f79fc605a7eb39361576a3fb6f636a328b0e6e21ff270de97a600e8",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261101T224246Z-22628.jsonl",
+     "lignes": 696,
+     "fin": "3bc2d63d96f374ecfa043d1ff2258f1b657eeac31f4730e29180ca85c802fdf3",
+     "stop": false
+    }
+   ]
+  },
+  {
+   "jour": "20261102",
+   "clos": 168,
+   "empreinte": "aed8d5ecfe21d188f4c08797c8ff0861e8b7be0342e16cb80de154c58c3fd61c",
+   "ouverts": [
+    {
+     "nom": "audit-20261102T004456Z-25312.jsonl",
+     "lignes": 413,
+     "fin": "2febf86d03f888de9ab5f8362dd95daf2141fcb321e1b1f2df3a2d3ce3fb13e5",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261102T095345Z-27020.jsonl",
+     "lignes": 553,
+     "fin": "7ff0948762d5cf915b1d9135bb66b3875b5ccfb1f45ea43d68edeb6ca8ee5f15",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261102T115454Z-14648.jsonl",
+     "lignes": 1001,
+     "fin": "9d2cff703eaf6f803ec3f922508e0272fb2ea5e9b3296729ae2bce1281102ceb",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261102T150146Z-31016.jsonl",
+     "lignes": 1925,
+     "fin": "a52d62e11e1a102c216c8873a374cf04431ed5d5074934c8d925318c1ecb67df",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261102T223041Z-11056.jsonl",
+     "lignes": 456,
+     "fin": "2fb0f194251ee680f8ef9fb8ead2bab94343726591e1977035e03993d2dc0e56",
+     "stop": false
+    }
+   ]
+  },
+  {
+   "jour": "20261103",
+   "clos": 262,
+   "empreinte": "8c9e56f20a12b3b18358e33b53fee6345164ac2ed6f330a8f3f0a0b98fde99ad",
+   "ouverts": [
+    {
+     "nom": "audit-20261103T004041Z-8680.jsonl",
+     "lignes": 72,
+     "fin": "0fa0d3be9055601ee8ef9a96b0c7ef28c19b981ba04e6173f8de96bd0c26e4e3",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261103T074545Z-32156.jsonl",
+     "lignes": 61,
+     "fin": "32795537906e4a4002f3d6dfbf44e5f8183785af56d038267a4f2bbfa310ffb6",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261103T080339Z-4488.jsonl",
+     "lignes": 4,
+     "fin": "3b24c88e373a2ca31967763d449bdad5f919f028870b3e6f447255c806f08675",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261103T081354Z-7240.jsonl",
+     "lignes": 362,
+     "fin": "62b1504a12166699b17e2ff007e04a9eb9802d36386dde669e90e6b3ba86778f",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261103T100046Z-27788.jsonl",
+     "lignes": 151,
+     "fin": "bf0464e81104812e4d6959d6c17287845b5403ec7dd7eb917f0bb8cb592d5be6",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261103T124903Z-12364.jsonl",
+     "lignes": 1,
+     "fin": "06af205375ef0a5a680ac39cd579cf54b793ec82caa35defce44141f4bbc3765",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261103T164033Z-22276.jsonl",
+     "lignes": 20,
+     "fin": "62e06b9d6433609e4724558bb572b75c1bc2ec61a4ccb7242ab250d7a499028c",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261103T202023Z-31324.jsonl",
+     "lignes": 1,
+     "fin": "f15ea7463faa5077c2fb0a65b5ac4656cf14a0cdb14a3565511e7e0a410bdbfc",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261103T205520Z-30748.jsonl",
+     "lignes": 3217,
+     "fin": "a3637afa2b21875e4f31a93fdf27911c911098a4359df8b305b55834600eaee2",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261103T211547Z-27064.jsonl",
+     "lignes": 1,
+     "fin": "1de21d0a7d46c9d50ae76d9f5a0e8284702425ba235d0c073831a13b27f73c11",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261103T225520Z-31332.jsonl",
+     "lignes": 1,
+     "fin": "d9489ea4e79574ed71e77264a60a1e7a24729c4e22879c02b4861e296b77ca5c",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261103T231516Z-6636.jsonl",
+     "lignes": 5,
+     "fin": "94eeb5bb4fa16a9a77e0f81d0bc1913168e4590e0dd26ac3014b27178323be2b",
+     "stop": false
+    }
+   ]
+  },
+  {
+   "jour": "20261104",
+   "clos": 2,
+   "empreinte": "4204c17c8f7b019198b8249fc9e3a48c42bc775922acfc6a681155d4ea9bb249",
+   "ouverts": [
+    {
+     "nom": "audit-20261104T002630Z-28872.jsonl",
+     "lignes": 24894,
+     "fin": "5bbdca6750030fad844135162af7de8b88d199eca4f9f3fef98352ba84271caf",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261104T015537Z-11372.jsonl",
+     "lignes": 4,
+     "fin": "98f1f4c3ef84ef9b034cdb93ea406be03e476bd311cbb971cd6815907d464e3b",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261104T084437Z-19696.jsonl",
+     "lignes": 1,
+     "fin": "4a663f661d27a583a721871580b027776dc647289c4360fad03a21172e48a9cb",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261104T104318Z-31852.jsonl",
+     "lignes": 1,
+     "fin": "558c0d74ff06ea2dc9df7b9caf11983d686c9b5d9726b9a210fd916a568e58f9",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261104T134320Z-31764.jsonl",
+     "lignes": 1,
+     "fin": "c92dcb260c5195c488bcfee3f2cf3199921b5a7b83b5ede5d9e2f93e838b1362",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261104T140236Z-14808.jsonl",
+     "lignes": 1,
+     "fin": "e0b186ca32dbb80ce590d24e5b62e0ad8ada3664b6e4b3e2d38aeb33e00d07f1",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261104T140401Z-34260.jsonl",
+     "lignes": 1,
+     "fin": "fa829f682951057df494787ece7a2a96eaea998f0b0a46f6bf0bb18b2505ed25",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261104T143815Z-24964.jsonl",
+     "lignes": 1,
+     "fin": "20ee0bf0ec78d931d5216924c49bd1cd36b25f775f5bfe1495169313edaa420a",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261104T180121Z-33680.jsonl",
+     "lignes": 712,
+     "fin": "e13970bd8d55e96caef29b4eb2252915133fe432bf2d47ca6f261a57ed365d43",
+     "stop": false
+    }
+   ]
+  },
+  {
+   "jour": "20261105",
+   "clos": 5,
+   "empreinte": "12cce527d9ab641b00cd04c8f34f8e206616ce74c98c84f29f79238c62fc798b",
+   "ouverts": [
+    {
+     "nom": "audit-20261105T080911Z-3120.jsonl",
+     "lignes": 2,
+     "fin": "c066398d6911f8c80fae83e706b7dbb2cd0f34e6dc4e4b970388d8267e9435f0",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261105T143941Z-16808.jsonl",
+     "lignes": 1,
+     "fin": "2b24d1bb0716f4b13dc43db24823f16fd4ed8e93467b65ed24bb88fbf31c6b49",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261105T151009Z-29624.jsonl",
+     "lignes": 4869,
+     "fin": "52fedd10c717f346e501676cee92815ef41a36bf596ecba5f65546982142e867",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261105T152110Z-33196.jsonl",
+     "lignes": 63,
+     "fin": "475cfc0940c0a809b37e321843cd962e0b5712602994fd2bbc4ee78049ce898b",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261105T180025Z-15116.jsonl",
+     "lignes": 265,
+     "fin": "bf6789253cac7dcd943000dc4b038feff5b84e1468950d985cded1e24686ec0d",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261105T213452Z-27504.jsonl",
+     "lignes": 328,
+     "fin": "b434dbbe7492a2d819ac604ccc958295b7a47e369ca92b7622b36a0fa0a1281f",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261105T215316Z-29304.jsonl",
+     "lignes": 539,
+     "fin": "a7e2c471f1af96ab4b913bbb05adb36315390339035a24f7086a9373f9f96816",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261105T220421Z-5004.jsonl",
+     "lignes": 784,
+     "fin": "07f6884e4ccd0d4e595a7050bee413695fbc0fcf6a14aac14e3a072020f0caf9",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261105T223000Z-16952.jsonl",
+     "lignes": 70939,
+     "fin": "5049f853b96ffc27189a6a330a36edde250f9de9291b0b349d07102408f53e3f",
+     "stop": false
+    }
+   ]
+  },
+  {
+   "jour": "20261106",
+   "clos": 7,
+   "empreinte": "a45a9f502db35b874563ff929f3f31c5a2543b4bbaa5d850a5cb95f844fe135f",
+   "ouverts": [
+    {
+     "nom": "audit-20261106T011842Z-33436.jsonl",
+     "lignes": 91,
+     "fin": "0c2a58052a79fb57ed360253d1164ee6e3f1af92ee8b1cb62691d854b658b7bc",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261106T094939Z-17352.jsonl",
+     "lignes": 1,
+     "fin": "c310db632137cd61f3afe77a326f009d08f0529d5844f6fe3723d35c6db44b33",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261106T121242Z-28856.jsonl",
+     "lignes": 1,
+     "fin": "affb96f59c1450ececcb506122efd5a5a379686a593885ca6c44023a985f3a7a",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261106T154004Z-17884.jsonl",
+     "lignes": 1004,
+     "fin": "0e2cad9468614a23df8f56efd5c9053677f32763c08cdc0f8ed978f0e98e8fa5",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261106T215211Z-32492.jsonl",
+     "lignes": 1,
+     "fin": "10e08312a41ed4f791c6b9a81dec999b08afdc2fce0a24fa4fe525e80f8d17d2",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261106T233123Z-21256.jsonl",
+     "lignes": 1,
+     "fin": "4a69dd69747547dea39eec891bc0f9534d88a08e6666873877e52f5bf924fc1d",
+     "stop": false
+    }
+   ]
+  },
+  {
+   "jour": "20261107",
+   "clos": 1,
+   "empreinte": "b7fb61799bfdef2b3c8174ccdecefef6f516ca12d560450c5b7e4cf36a8c1493",
+   "ouverts": [
+    {
+     "nom": "audit-20261107T074545Z-26992.jsonl",
+     "lignes": 1,
+     "fin": "8f6b7a50c60726794c6a42d8ac0f521a92137cb7ff1639953be65fd44c03e4c7",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261107T092312Z-15092.jsonl",
+     "lignes": 1,
+     "fin": "56577e7e53c4bcb4945453a51c9e4abcd0b8ce32efcb804ee2e9e1a3c75e7ad8",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261107T131210Z-31932.jsonl",
+     "lignes": 1,
+     "fin": "c6fc89129f9b30af5b76b07170ae37efc39b03efbb56c1e8bc34084439f0e19d",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261107T174713Z-24232.jsonl",
+     "lignes": 1,
+     "fin": "db6a0cf0185c6707be3d6a2a80ab276ee6551e7960a766f45578ee0292cbb994",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261107T231407Z-7080.jsonl",
+     "lignes": 2713,
+     "fin": "ef4f71504395132ded1fec5b15f0755031800976e4cb3f08376814239cfab809",
+     "stop": false
+    }
+   ]
+  },
+  {
+   "jour": "20261108",
+   "clos": 271,
+   "empreinte": "4101773e640b419612ee8c7d4691121bcd53acef1fdb3ca18350a680286ca3cd",
+   "ouverts": [
+    {
+     "nom": "audit-20261108T120032Z-22388.jsonl",
+     "lignes": 1,
+     "fin": "ef6af4a97aeb2dd6866e47d3e8c04a11983eed3bd1a385779df3239d1f8adab6",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261108T182514Z-12228.jsonl",
+     "lignes": 2884,
+     "fin": "ebf400b337ed4221051ae002ee5a521377632f1ea7dd988ccc17bcc6b28ab2b6",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261108T221650Z-5012.jsonl",
+     "lignes": 5,
+     "fin": "f90cb27addbfb5adb1f64864a018e6962d5948ef507ce4f78200cedc1ee431db",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261108T221949Z-9400.jsonl",
+     "lignes": 5,
+     "fin": "6f87163aba3b912bd4182199ceab58cc3b699b5401c5fd38b85ecf4efbb5381e",
+     "stop": false
+    }
+   ]
+  },
+  {
+   "jour": "20261109",
+   "clos": 448,
+   "empreinte": "b2fbbc27ee3a07f736e511b1caf942c37a7f4b477cf7aae16c4d24d25c2acdce",
+   "ouverts": [
+    {
+     "nom": "audit-20261109T004128Z-28476.jsonl",
+     "lignes": 1,
+     "fin": "560f9ab989f8738c31dc3abf0efd9bc70726ac243ced93467e4d36bcf99d951c",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261109T013421Z-4280.jsonl",
+     "lignes": 7,
+     "fin": "30e415486850c3ba57c4f2bb5ea23f9bce786d512132c5cf5e7a7b502badd37d",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261109T073157Z-5032.jsonl",
+     "lignes": 1,
+     "fin": "40ab36894fc1a84d3c46ae807416af47d8be09be9ffb982f1f1074eb51b184e8",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261109T073605Z-12108.jsonl",
+     "lignes": 1,
+     "fin": "c9c8ab31873240d56ffb342ec7d1965192c63d15a62195c64b418fb911aff215",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261109T090227Z-23544.jsonl",
+     "lignes": 1,
+     "fin": "921b058df8a57561863b466c426287f983f0cc00f69fd99b608578d2c54a67d5",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261109T100429Z-34564.jsonl",
+     "lignes": 1,
+     "fin": "b887c6658c0c4415b82afb2bb91b06d35c857ad42e75dac26307d2deafedf64f",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261109T153405Z-23572.jsonl",
+     "lignes": 1,
+     "fin": "f3128055dd396473e5dc28191137676e69640c81db4b07d16ab26eecada4af18",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261109T220317Z-2276.jsonl",
+     "lignes": 1,
+     "fin": "94948f4a6b974a9e7aa09aafdc28fde0b2a89f9e423f0acf0470f17f62513b68",
+     "stop": false
+    }
+   ]
+  },
+  {
+   "jour": "20261110",
+   "clos": 146,
+   "empreinte": "9d57fca177fe2ece3f103e5a47c0e28ed36062d56335b9ef078321f259155323",
+   "ouverts": [
+    {
+     "nom": "audit-20261110T063414Z-20116.jsonl",
+     "lignes": 6439,
+     "fin": "0ced9d22769c03f0d1d712ad6d6c0117231ff3bb21d63b1b58addb4d6b903058",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261110T063546Z-24332.jsonl",
+     "lignes": 1,
+     "fin": "e7a07b41bf8a51c60e840c41cb302507e740380e89116bde4403c585daf037db",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261110T082717Z-372.jsonl",
+     "lignes": 1,
+     "fin": "12a3ecd719e0f99fc6ec82bcc46f53ce9daec6c823becd58a2309a997491959c",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261110T113916Z-18460.jsonl",
+     "lignes": 1,
+     "fin": "139b10a07d2e7eaa7b41bcbff4b912ad9ae194bb36ebb4557a7c09dfaea8fbbf",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261110T130957Z-22212.jsonl",
+     "lignes": 2923,
+     "fin": "939ac6afce83b6b910b41d1ca0aea5c8b929f72bfe6e69aa9d0275e34f6813dd",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261110T160755Z-34308.jsonl",
+     "lignes": 9097,
+     "fin": "adc68c65df57fa755d127d99d28b35146e9eb6adf519fd835e3aa38b8e9a2f87",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261110T162033Z-23380.jsonl",
+     "lignes": 1,
+     "fin": "b3fb3022cc4071d52149f3088f41137a213d606ed046dc3edff96eb011bca0c2",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261110T165219Z-31276.jsonl",
+     "lignes": 1,
+     "fin": "4c95207e96674f3aa723670040c7cffc66cf221c41173c3968f6084ddd77783a",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261110T212247Z-26836.jsonl",
+     "lignes": 1,
+     "fin": "db16b6f2be7c59ad7ef188659be9a07c486f23d1e5c52d72e705ec47631f5dcb",
+     "stop": false
+    }
+   ]
+  },
+  {
+   "jour": "20261111",
+   "clos": 0,
+   "empreinte": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+   "ouverts": [
+    {
+     "nom": "audit-20261111T065753Z-31480.jsonl",
+     "lignes": 1,
+     "fin": "60958bbd294a7ff1958499d5550953489ec00442c34c311b7038c89085905e87",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261111T103526Z-19332.jsonl",
+     "lignes": 1,
+     "fin": "2586106e1b945e76048a9b188b70a3f97e6ea7ab975291c218eab8469b435dce",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261111T190505Z-4456.jsonl",
+     "lignes": 1,
+     "fin": "096d4d9f4eb09274325a301fac8e29c352fb75439f78d1e6e193240b04e77c79",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261111T190611Z-8524.jsonl",
+     "lignes": 4719,
+     "fin": "666f1eacf9eefc22b2642be6b2a7fca41a513896d28f91a31cbc72f1f149d634",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261111T190703Z-16576.jsonl",
+     "lignes": 1,
+     "fin": "a78a284e374bed80f5fabbd514b9be20b47d14d028eb54f237fa0db55cd3436b",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261111T225423Z-9892.jsonl",
+     "lignes": 1,
+     "fin": "ce998d850960ead4f014f1368e9a93a5a120df12600f779b0d903381431499e9",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261111T233756Z-15852.jsonl",
+     "lignes": 1,
+     "fin": "5932e423707ceb57636700ad430147a5563d11f587f3a7a7a1f6335b993ef1ea",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261111T234242Z-21848.jsonl",
+     "lignes": 108193,
+     "fin": "bdc0a4257e288a589c01f57eaa47b6a104e90ca214ac391eb1a840fe8c8112cd",
+     "stop": false
+    }
+   ]
+  },
+  {
+   "jour": "20261112",
+   "clos": 13,
+   "empreinte": "2a736fe056168431b190ff5ab333712ac003d4e93cd0b33137ebe91db9d1c926",
+   "ouverts": [
+    {
+     "nom": "audit-20261112T003024Z-27796.jsonl",
+     "lignes": 23,
+     "fin": "f2188559a6b2ed77373170f06b5cba8fb0f0ee3332aacd845129db62c9f67e0e",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261112T003517Z-28664.jsonl",
+     "lignes": 3,
+     "fin": "7cd653fbb1b6151f7f01998a7b2d585cbf17d63d0a80c76e6b76a39915fc9567",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261112T003517Z-4156.jsonl",
+     "lignes": 5,
+     "fin": "521fd9d784a2ce7553a5eef4de352df85882cca1c21a2cb24c6764a561d60862",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261112T003517Z-5704.jsonl",
+     "lignes": 3,
+     "fin": "01ba346d18faba9d70946326976cc4712503f8a111e90e014049f656c6e5c62a",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261112T003537Z-2864.jsonl",
+     "lignes": 5,
+     "fin": "f5dc59689540f79e57d8abcc049383528151f012e32d879838e187e24ed10ace",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261112T003538Z-18812.jsonl",
+     "lignes": 5,
+     "fin": "21e5aaa23e653e201854b3765b0a3599e112943b8acd05508669ed37cb3b2952",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261112T003544Z-27908.jsonl",
+     "lignes": 3,
+     "fin": "b8c9de97ef8e93c3ee081b640c0f6d1d0c3bb80c44c480413a97b06f420d06c0",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261112T003558Z-6560.jsonl",
+     "lignes": 3,
+     "fin": "eacaf682cbd4200159d5659dbfad972d0a41aca03a05440ed0a8303c7c8fad14",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261112T003601Z-29308.jsonl",
+     "lignes": 3,
+     "fin": "e3269bc96f54fb3001d462af7ab7c189b36ad9bdcc257fe0a1eb4835cb17ded8",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261112T003611Z-9336.jsonl",
+     "lignes": 3,
+     "fin": "ce87d7851e5f8b87d4ac2f33828052802764cbe26b1c0f6ba242bdb487b0711c",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261112T003617Z-22564.jsonl",
+     "lignes": 3,
+     "fin": "d77ee7b01f7bafee5e4783d522c5c838cb635bfa0939faf8ac2ef5fa7f5c78ba",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261112T012236Z-3844.jsonl",
+     "lignes": 1,
+     "fin": "9f57004af88562af848517ed5afaf4e8060eb0fe51250671f3f0c757e66a49ae",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261112T014942Z-6192.jsonl",
+     "lignes": 1,
+     "fin": "42e030a2c8098d969caed531e070dd90f6b251f74bdf47550ea32ce7010ebaff",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261112T073813Z-9972.jsonl",
+     "lignes": 1,
+     "fin": "7a2e57b95e31db13aec329404de31d3051337a6f76330f0fad814aa86a55fe10",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261112T094141Z-18992.jsonl",
+     "lignes": 1,
+     "fin": "e3f18777cc76166116030b35e015de73d0e441da13b1fff891ab8696e41181e8",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261112T103546Z-10776.jsonl",
+     "lignes": 1,
+     "fin": "7123ad123eca27eed3ea8ef0a0386a96f253edac5409d4fc08612c81f70d5a25",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261112T165304Z-4056.jsonl",
+     "lignes": 1,
+     "fin": "a09541292e01a4416461921979a1dba41fcfd29d803b019b3c1dd2bde46cb52c",
+     "stop": false
+    }
+   ]
+  },
+  {
+   "jour": "20261113",
+   "clos": 0,
+   "empreinte": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+   "ouverts": [
+    {
+     "nom": "audit-20261113T005853Z-26408.jsonl",
+     "lignes": 1,
+     "fin": "a9b2da9b0259a9a08b9b78a6f4bcf9922000c01fefff02df4f8d899af2b445d7",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261113T065111Z-31484.jsonl",
+     "lignes": 1,
+     "fin": "5521387d15b1dd3025dcf95f035db5655cb826894c812b9d2a9e27095d294413",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261113T103208Z-33680.jsonl",
+     "lignes": 1,
+     "fin": "a2dee2fa4117de79ccfa5868d1b466a8ca156a64e5a7ed35373d650cbc1cc912",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261113T152109Z-15904.jsonl",
+     "lignes": 1101,
+     "fin": "ce9eb51dc8d9e270a69652573dbe72995b0d0adfa6728c0ec049a15cb2981e56",
+     "stop": false
+    }
+   ]
+  },
+  {
+   "jour": "20261114",
+   "clos": 0,
+   "empreinte": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+   "ouverts": [
+    {
+     "nom": "audit-20261114T092501Z-20308.jsonl",
+     "lignes": 21230,
+     "fin": "c92481ef1dc395dc70cfad64ef8ff60a440a1778ec09b3eea505f4016de210a4",
+     "stop": false
+    }
+   ]
+  },
+  {
+   "jour": "20261115",
+   "clos": 2,
+   "empreinte": "47981154421e92276749e7a3300f71cc9f96c643ae240f89cd252d61073bf623",
+   "ouverts": [
+    {
+     "nom": "audit-20261115T200958Z-29484.jsonl",
+     "lignes": 1,
+     "fin": "fafcdd6c550f699a4b1bf570b13ff28a369ba4a342c3a1b031503582a9efbb43",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261115T215415Z-24988.jsonl",
+     "lignes": 3,
+     "fin": "ba06d5b132a136f3000836e354d1700c24a6aaea0cd74891891981e89fc4ad7c",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261115T223406Z-31060.jsonl",
+     "lignes": 883,
+     "fin": "3fcfff04d77ead18806968ac29383a68c5ba58816ab62b7394fe41010ac233c9",
+     "stop": false
+    }
+   ]
+  },
+  {
+   "jour": "20261116",
+   "clos": 7,
+   "empreinte": "8a778635660d5976b483842ecdd0b477a16adf10bb4212725965c752b4bc4f32",
+   "ouverts": [
+    {
+     "nom": "audit-20261116T163259Z-38636.jsonl",
+     "lignes": 22,
+     "fin": "56d809bab928231406264516d3b3bac1960d7a6b5589ddd5e73fcb6b06f9432b",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261116T235550Z-10196.jsonl",
+     "lignes": 1,
+     "fin": "224007a30cc3139775cb0212c6cba2fbae2fb59027539f7962f3d78e77a8bad0",
+     "stop": false
+    }
+   ]
+  },
+  {
+   "jour": "20261117",
+   "clos": 23,
+   "empreinte": "708833e669b2e286eacabe2b6341f45af4110b730dd1f444b28d1b8b36b773ca",
+   "ouverts": [
+    {
+     "nom": "audit-20261117T062757Z-19924.jsonl",
+     "lignes": 1,
+     "fin": "306e400b786db5d8ffb755ab954d1020fcd6f2f40cdfd8ac7d3c59105ea40c06",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261117T062850Z-23428.jsonl",
+     "lignes": 26917,
+     "fin": "447cf1b967ff3df259c96ae20843d8acb4ea78a2605d9ea317227c93c9eece19",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261117T063235Z-8908.jsonl",
+     "lignes": 3,
+     "fin": "7f7203e1dd7a55299bc3299fc0cb2766852b4962e01ff5a2f0459e8a59bd8039",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261117T130158Z-15604.jsonl",
+     "lignes": 1,
+     "fin": "8717d653823fd2196cbb8a186560dac3a9c8cd4f4d46ffcc93b87a597644ec7d",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261117T212219Z-18796.jsonl",
+     "lignes": 1,
+     "fin": "31f28063ce2bc58af851c275d940f1dfee3383bc749d2bfa4709fcb2f9029360",
+     "stop": false
+    }
+   ]
+  },
+  {
+   "jour": "20261118",
+   "clos": 13,
+   "empreinte": "4d036ce320160ceee33d1ac7162d6645dc79464fd8818ffe62981bc2adc1a1d6",
+   "ouverts": [
+    {
+     "nom": "audit-20261118T005605Z-21040.jsonl",
+     "lignes": 1,
+     "fin": "c509126e6e505af845f3f249945db07f1a772a5f111f0a1d04c026e1dfe79838",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261118T084745Z-21132.jsonl",
+     "lignes": 1,
+     "fin": "63af2871275b5876f587d058d886b64db16e46c9b642d759922d51275f38817d",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261118T091650Z-3608.jsonl",
+     "lignes": 4985,
+     "fin": "865634acf86698f6c7c5925b542f728a2e8542074382aeacfd171556321c3789",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261118T100125Z-29272.jsonl",
+     "lignes": 1,
+     "fin": "b1a59c26a8fcadb2f80da1b08ca5b30f56f6e7061703d35242dcd9625003b9a9",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261118T133303Z-29376.jsonl",
+     "lignes": 1,
+     "fin": "2cb15c49864a88d78b5fdc68a538060c7c2dd5a565ae27d2f82152d4c51b7aaf",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261118T133950Z-11048.jsonl",
+     "lignes": 2993,
+     "fin": "cef4c234a2e24382bb0c985f3d7bc5f2072e40b9d84143c61f5fb14264a755bf",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261118T161301Z-14092.jsonl",
+     "lignes": 9821,
+     "fin": "452e5ccd18cd4befe52fededbfbe30cae1ea34fb62c65de6cd535869101da6a0",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261118T212004Z-18236.jsonl",
+     "lignes": 1,
+     "fin": "d7b568065ea02087f42c54992a7b134fecdffb2a1a71e1729b6ac11d5c58e99c",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261118T231645Z-13864.jsonl",
+     "lignes": 1,
+     "fin": "0e919175169860e756cbfb15e2916f63da75a2c87c058c9a8aa6e6f1d4343259",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261118T235044Z-22364.jsonl",
+     "lignes": 1,
+     "fin": "3fcd1c62291c2c8f2c40f5901853cc00445108e4a2aa4eab67d52b4bc4b00d77",
+     "stop": false
+    }
+   ]
+  },
+  {
+   "jour": "20261119",
+   "clos": 220,
+   "empreinte": "92a00b43002f3224e6263458bc5c69f5e0e31a025f7f40d01f511825ec0428b2",
+   "ouverts": [
+    {
+     "nom": "audit-20261119T004637Z-33640.jsonl",
+     "lignes": 1,
+     "fin": "24458907a10541bdb067877ac02ce49ce762f06e85e4ef468003fe065b58582c",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261119T020131Z-18132.jsonl",
+     "lignes": 1,
+     "fin": "b1bc6de6e587488237dac8a0fd1e7f3e629740d419c10c944a08b9a29d5771db",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261119T020259Z-14164.jsonl",
+     "lignes": 5992,
+     "fin": "6199691da8f78936078ec548991250fc650ed3a7cccf0849f671962d1aa70655",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261119T070105Z-34856.jsonl",
+     "lignes": 1,
+     "fin": "88d1a3929027c33d6ffd09d2cd661fdf960ed6298e59ba4832becb0e5dda9a70",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261119T081014Z-26444.jsonl",
+     "lignes": 2927,
+     "fin": "901ec20ca6a80438a1d921794e4b05bf065b69c302ea97a15aa993bc6ed021c7",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261119T113051Z-12448.jsonl",
+     "lignes": 4261,
+     "fin": "704450afd95e1525f9d03a5a906eaafcf65f87f9a2eb2546f5b2cd36ddfb581f",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261119T133022Z-28080.jsonl",
+     "lignes": 1,
+     "fin": "824498c81410ec73fc86eb4355c4542c11964358409b01a0b250f7a4aae2c183",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261119T163500Z-33244.jsonl",
+     "lignes": 1,
+     "fin": "5581955488bdb3d19ceafaa0fa28ce8ba7f784f23322f2cb2eb972213a4f453a",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261119T164821Z-25372.jsonl",
+     "lignes": 1050,
+     "fin": "35fc54030551d373ad0829a3739f4cf1e224265c83b23e4416a73d01af2ed76a",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261119T175026Z-2500.jsonl",
+     "lignes": 8000,
+     "fin": "01d9aabf9045e17e0f64133ec6523931d3744999902cb2ff3bb14630b69dfb04",
+     "stop": false
+    }
+   ]
+  },
+  {
+   "jour": "20261120",
+   "clos": 0,
+   "empreinte": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+   "ouverts": [
+    {
+     "nom": "audit-20261120T110341Z-15856.jsonl",
+     "lignes": 1,
+     "fin": "6ce0dcafb08664e7267ffa1187a40e24b6c4d492f2a71e55a6f981f074f9098f",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261120T134050Z-22360.jsonl",
+     "lignes": 979,
+     "fin": "947e2e82d69fbfc48873e67fdf9e6d54805f437da3323f85b95b7a8eada8a49c",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261120T144259Z-34196.jsonl",
+     "lignes": 21638,
+     "fin": "9fa0b5d0d12a1c153797cc4056fb21c2f705414478ad6e64b55feba58e915094",
+     "stop": false
+    }
+   ]
+  },
+  {
+   "jour": "20261125",
+   "clos": 16,
+   "empreinte": "864c2302fd746d8a32376ee02542fb74d89d9b0e704418b6daa30ff27cf18032",
+   "ouverts": [
+    {
+     "nom": "audit-20261125T134142Z-21872.jsonl",
+     "lignes": 3599,
+     "fin": "c65b543c173549eb1b0b8025bfbbfb019d6ead7d7397d52d97d520efdf9c220d",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261125T134227Z-12676.jsonl",
+     "lignes": 1,
+     "fin": "cf712d03903bc02b7612c020600d55218b5bdbf872be83ed36f60940158b808e",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261125T162328Z-27828.jsonl",
+     "lignes": 1,
+     "fin": "2c2158a31b40e527979e5966cc1476277f57d0cb9e76aec49e5ddefaf54b6735",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261125T220447Z-27840.jsonl",
+     "lignes": 2290,
+     "fin": "f62cf9896fe17b266ab0808bb8706c87522d38ae69ba7b1b2ed4c5d5fcddc15d",
+     "stop": false
+    }
+   ]
+  },
+  {
+   "jour": "20261126",
+   "clos": 0,
+   "empreinte": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+   "ouverts": [
+    {
+     "nom": "audit-20261126T074443Z-18760.jsonl",
+     "lignes": 1,
+     "fin": "4f2666c0320df0040f437069acabf84f8345a39f3ce9fdde8729bebe01e91670",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261126T074551Z-26480.jsonl",
+     "lignes": 23,
+     "fin": "15560d59f9ae1933d96b20f0847e9d7a7a6f42b417c73a743faed0eb58d38fd7",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261126T075451Z-11816.jsonl",
+     "lignes": 6,
+     "fin": "c0b88ebb657b5ad69b53c16e0d3bb3e985fa676b690b5d10246a9814aa6a9e9d",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261126T075613Z-24876.jsonl",
+     "lignes": 1,
+     "fin": "dd3b825f342ea2b89e840869c96edde611f2e0b8d830021d3635927ae79a65d0",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261126T075644Z-15936.jsonl",
+     "lignes": 5546,
+     "fin": "9d4b177e6c453c3cbaebe98ffb18c76cef025041f38a19a2d20146324cc8e483",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261126T080040Z-25944.jsonl",
+     "lignes": 1,
+     "fin": "055b16136bcc276fe2b7d6413ddc6b51af405d27b1456c2eb930fafb8f45291e",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261126T081820Z-24304.jsonl",
+     "lignes": 1,
+     "fin": "c4be9bff868859dafee657afaa48c37309497c0ed51c90f3036af7cc113d813a",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261126T095753Z-5640.jsonl",
+     "lignes": 1,
+     "fin": "47bdc70c1aa2edde9b5068dcf1c5b403bc7147a10e9dce890e21c65a77646375",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261126T154517Z-10080.jsonl",
+     "lignes": 3,
+     "fin": "2814d24ddeda17a69b272107d6f335fdbb94b800a079bdd8737d2ff8152db8e9",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261126T164559Z-23472.jsonl",
+     "lignes": 1,
+     "fin": "e2942375b55433cbd2139137c9575b041fa3e445ed1dfbd6e56f0cd28fd37463",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261126T165404Z-30652.jsonl",
+     "lignes": 3,
+     "fin": "4132cd9d45cc86ea4ef358b03663647a751378b429d95dd216ebb0c26346afef",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261126T205328Z-12056.jsonl",
+     "lignes": 1,
+     "fin": "36fd1632628bf84993b40d140aba149199aab50edea56d23a1cca2b9ee92b5bc",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261126T210225Z-15408.jsonl",
+     "lignes": 1,
+     "fin": "1198492dbfdd36b03f4adf33e06d90372bc60dac56403f33ea851739041c5e05",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261126T210331Z-19260.jsonl",
+     "lignes": 473,
+     "fin": "ec2d1354b0db1a41f27553e4e227ceaa683100259a1946b69b82b95fa6b28a1c",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261126T212437Z-19200.jsonl",
+     "lignes": 1,
+     "fin": "7881af2dd0076f1bcd021c81e3b15785e66745528b65811bd2be4c134b334487",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261126T225018Z-14816.jsonl",
+     "lignes": 1281,
+     "fin": "27b38ddb716f614e0ec3549891b9253e9efc229014433903a67036508f73f061",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261126T225142Z-26828.jsonl",
+     "lignes": 3,
+     "fin": "2541eb0c7117550cec72d9fb4da28c7eb9ebf090a4e65bc7a97ed7e8b7ca782e",
+     "stop": false
+    }
+   ]
+  },
+  {
+   "jour": "20261127",
+   "clos": 0,
+   "empreinte": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+   "ouverts": [
+    {
+     "nom": "audit-20261127T080221Z-21124.jsonl",
+     "lignes": 10960,
+     "fin": "1365d49210dddcece39a7865284abe653b9f88d0816d62181842325805686ec9",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261127T080353Z-21100.jsonl",
+     "lignes": 3,
+     "fin": "2b7a530b57a9916c9ba99d1455f14027cb59b89823c255222648bed2440af494",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261127T112629Z-7876.jsonl",
+     "lignes": 3,
+     "fin": "90c680d128920ea7ea70146fc294431930f24fa3f5ee8d88a15d8c156dad7ed9",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261127T130823Z-13692.jsonl",
+     "lignes": 5,
+     "fin": "e286e0bf9af4dd7824c0b6d4e09153539955484abb269916f4ae52f3491bd736",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261127T162003Z-18304.jsonl",
+     "lignes": 3,
+     "fin": "b044f4e5056a541eaf00cf866776398f0e8b33ddd4a887fd866db24bc4ae7301",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261127T175825Z-3192.jsonl",
+     "lignes": 3,
+     "fin": "496710aa896d741f75244d03175e0368ab7f8bd863b983db5b7a8f38b3ed6b45",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261127T194550Z-34020.jsonl",
+     "lignes": 1,
+     "fin": "86b919f15ffe91ac691b5ece4fcd485743ea6d51c4fa397c618f9622bf314cb1",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261127T194835Z-25948.jsonl",
+     "lignes": 3,
+     "fin": "f6993f9562d9eecd2298782bf9d10a400c1c0cfe8a2a9c7e159ac4883503a457",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261127T221152Z-11204.jsonl",
+     "lignes": 1,
+     "fin": "9efd5f1cc02aca85d6044e3565714b0b1fe701944542c9a195255529bb29b8e2",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261127T224414Z-22220.jsonl",
+     "lignes": 1233,
+     "fin": "50529ef7d67297cd817ba93329002b82d970c70270cb011a9bfe1b4f3091fa02",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261127T224550Z-36644.jsonl",
+     "lignes": 3,
+     "fin": "6249243ba23344a2f2c8104eac8cceddd93aa7e7085f99af9bb108e959177b24",
+     "stop": false
+    }
+   ]
+  },
+  {
+   "jour": "20261128",
+   "clos": 0,
+   "empreinte": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+   "ouverts": [
+    {
+     "nom": "audit-20261128T083642Z-37460.jsonl",
+     "lignes": 874,
+     "fin": "f1de2b8e20714d21935a3932b8678960161679cc23eda12f6d014e8f4ccc633b",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261128T083748Z-26548.jsonl",
+     "lignes": 3,
+     "fin": "30cced34d8606f440919c8a995212ff4dd006b83a097b861b90884ddca129c44",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261128T235202Z-17528.jsonl",
+     "lignes": 1,
+     "fin": "63f228791880ec632d2f4361fe454dd33c765250a43baca249a13bf7973b36e6",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261128T235311Z-37876.jsonl",
+     "lignes": 4489,
+     "fin": "80fb55b0347df45f0e843b3a241c3a0bc503b3191c7a413e4ea5bb42dd330d04",
+     "stop": false
+    }
+   ]
+  },
+  {
+   "jour": "20261129",
+   "clos": 8,
+   "empreinte": "79de177690090bec13237bf533287ee28426d8e9b303c9df2fa2d6abf7f9de28",
+   "ouverts": [
+    {
+     "nom": "audit-20261129T014847Z-16700.jsonl",
+     "lignes": 3,
+     "fin": "134014aa2c1c2fb33eadd358ce7628cf0121dc2272ba7c5d2a4c4f9f819eff5b",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261129T040314Z-30956.jsonl",
+     "lignes": 1,
+     "fin": "b456e68f9d371a359a2036274a3b1ed292977b7e4064a5852defb6e39d97a0be",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261129T092156Z-3308.jsonl",
+     "lignes": 3,
+     "fin": "5c4c444c6b30493e3c1375538c44efaac000ff3514d64da9d7878daedf4f5067",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261129T094559Z-21324.jsonl",
+     "lignes": 2874,
+     "fin": "df089988a0bb374036365eb75f60e3a05351d12d964df0f4cd5872d620bee739",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261129T094732Z-2940.jsonl",
+     "lignes": 5,
+     "fin": "2015303216c2c3a12a44d88c73e3a7d569d64211400d2b7c34791e41a410b45c",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261129T160316Z-2544.jsonl",
+     "lignes": 1,
+     "fin": "a5d797b025e58aac995975e6640a09f27b2b3c951b74fbc6caafa851f2313a34",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261129T175111Z-3916.jsonl",
+     "lignes": 3982,
+     "fin": "a6ce4c6eafe4d6129a64d3f923c466c27671ef40f1b978f97ada76765aba9a47",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261129T175253Z-37096.jsonl",
+     "lignes": 3,
+     "fin": "166f29eb6146c0eb300b2b64127eaa3b64076e451bf069255311410520ab95cb",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261129T190902Z-29316.jsonl",
+     "lignes": 7,
+     "fin": "1ac286de059cf7e6daa7d44db5f1a65a27fa1c6d9c49e62190d5c963966bcdb5",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261129T220121Z-38048.jsonl",
+     "lignes": 1115,
+     "fin": "f6fbbe259651b887a41b2a177f35b3ab5d657efe79dc07f2d20861c6e56a499c",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261129T221550Z-2704.jsonl",
+     "lignes": 3,
+     "fin": "ae42cf25bb7287fbbc8d8c0d19266b29f969a20573181cbf1f06912afda9f2b3",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261129T224311Z-30308.jsonl",
+     "lignes": 1,
+     "fin": "92ac8d288b6d5a7c9bcdddbfb56c3903183c371413853fe6e4d480cae8377085",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261129T224617Z-36624.jsonl",
+     "lignes": 1,
+     "fin": "6f585357af2d2a8566719834be7ef441464052b8d4b15a614e0f6b54fa8a8174",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261129T230324Z-15132.jsonl",
+     "lignes": 2001,
+     "fin": "7e7177162a76a3f909dd278410d490692965f3db7183677a77379c1df7cd0a40",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261129T231454Z-9700.jsonl",
+     "lignes": 7,
+     "fin": "e700046365d2a7a9f1a7a214864f54fcb7c6505b356c2a00d8387b9f349db4af",
+     "stop": false
+    }
+   ]
+  },
+  {
+   "jour": "20261130",
+   "clos": 0,
+   "empreinte": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+   "ouverts": [
+    {
+     "nom": "audit-20261130T010627Z-16880.jsonl",
+     "lignes": 3,
+     "fin": "7a117558dd96cf543aafe9a75bd7b10c00638340deef08d72dbf827b903ef824",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261130T010732Z-14168.jsonl",
+     "lignes": 4055,
+     "fin": "90643029ba23e2bf42d9116c9ae6bcba7e84cf2e2893af95001646feb7c0f3d8",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261130T065123Z-7240.jsonl",
+     "lignes": 175,
+     "fin": "ef4ee002c5bf583b9f105565d0963bc83fc950707fcdb3a14d00da8b4dc1c9a9",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261130T074927Z-3768.jsonl",
+     "lignes": 1629,
+     "fin": "c10fbe104b96df05dbe03ad97922bb61f19688e2c5b7e740d71e68241c719c8c",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261130T075057Z-3788.jsonl",
+     "lignes": 5,
+     "fin": "ce135c3bc3ced0374b17f390c58836d43d49a9edd10bac58ebbadc681a23a3a3",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261130T092412Z-28040.jsonl",
+     "lignes": 9,
+     "fin": "2490e5d8725ccb849bc32bae64ba6b629a7d3994179ded7eacd6abe2422cd162",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261130T092607Z-22324.jsonl",
+     "lignes": 4534,
+     "fin": "00e8dd36c801b1797fe15a3652f9613b8ec258c3a959d0ad7bc03aa64992151f",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261130T130641Z-14672.jsonl",
+     "lignes": 1,
+     "fin": "f66436cbaa39c5858cd0a26190cd08727125721a6307d14fd516a80b4468d67d",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261130T141345Z-12448.jsonl",
+     "lignes": 1,
+     "fin": "3bdaa3427e56a8bca67479300cff5e87aa34c04bbfe65a3c365c36c1c699f4d3",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261130T141452Z-18704.jsonl",
+     "lignes": 1436,
+     "fin": "78ddd911347118efa32a66cbc3ea010e1e050851c8f3077e800b35ebb2f304f1",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261130T145716Z-23104.jsonl",
+     "lignes": 3,
+     "fin": "fe719df88b0c877f3c9f9d612598460c3834d7c4a7774a16e77c5ab729fee5cf",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261130T154006Z-21176.jsonl",
+     "lignes": 3,
+     "fin": "cd1ab4ce4cc055c0eadb0e484be0a89d132a5614d37f0245fbebcb616e486a6b",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261130T154053Z-13072.jsonl",
+     "lignes": 4681,
+     "fin": "94bfa4467d393d231119c7de73930c68a119a75813499991ec70fcc972190c10",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261130T170646Z-8488.jsonl",
+     "lignes": 1,
+     "fin": "7cb408a09d736d372262c88f75bb118b9b828204be4b9e2a32f7117004f360f8",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261130T201231Z-26456.jsonl",
+     "lignes": 1,
+     "fin": "7d540fae5d2b63204c068bd2a240001f4968dff01844cb166b537ed5decff72f",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261130T230627Z-27540.jsonl",
+     "lignes": 3,
+     "fin": "fc8ce2cc54bca917ebaa2bea269e837ee43e6b505cd87ee5d95e1cd1129d33b1",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261130T230734Z-26484.jsonl",
+     "lignes": 6150,
+     "fin": "437f326e2589b80e947bbc25475cee200bc1435dc1bcf6868adb0e98354ded30",
+     "stop": false
+    }
+   ]
+  },
+  {
+   "jour": "20261201",
+   "clos": 8,
+   "empreinte": "7f0094f0503f6293ad065c7e0a70852e8a3bc050f5af28ffe2db225903e10bd6",
+   "ouverts": [
+    {
+     "nom": "audit-20261201T082244Z-30676.jsonl",
+     "lignes": 7,
+     "fin": "6e7f6f883e23ed2e11740214398379d7ff54cc783d73b54134737f32fe1605ab",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261201T120532Z-9160.jsonl",
+     "lignes": 1,
+     "fin": "e5b7bef0c6fd0df054fc2f9c956ecdbb6d195c5ab72e58413bba3e6feacfb58a",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261201T122739Z-21628.jsonl",
+     "lignes": 271,
+     "fin": "b238f3ab6ce5907bfb65735be0482924523f2c5e3c5f14f06224c0eb851ecdc9",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261201T124241Z-24476.jsonl",
+     "lignes": 1,
+     "fin": "b421a83d47e7cee599268d5c07cb9d1757f6cb1f78e0a2449ed9d46bfb6ee9d4",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261201T133829Z-14916.jsonl",
+     "lignes": 1,
+     "fin": "d3691e7549831befedf9652d5219bb5f7b82708ee0e1daa8938456c2cc68fb81",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261201T133935Z-28976.jsonl",
+     "lignes": 1,
+     "fin": "c2e9c2b707543a2cc4cca0382e334d03ef8c3218f5fb372698ed26790d8a04e8",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261201T134306Z-13456.jsonl",
+     "lignes": 1243,
+     "fin": "a3eeff87062db383e095445bb2fd20773af96f438dbe73403720a1f975df8477",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261201T134440Z-1512.jsonl",
+     "lignes": 5,
+     "fin": "285aca73b33ab54132a305aad4eeb8ad9db24b751d75b9c1a3c0bc1b90a3e831",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261201T151351Z-28944.jsonl",
+     "lignes": 6740,
+     "fin": "1660f3deec650c29aec1f9ed9658759c4090ab34b8e5fd8d0a5f76a81c86ba38",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261201T200805Z-3368.jsonl",
+     "lignes": 9,
+     "fin": "23da57bb39d973fe98420e414a4b9ee26136a8fe292393612468e04c4f579b3e",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261201T230439Z-26516.jsonl",
+     "lignes": 5,
+     "fin": "2954aafa4013d2d7fba9a991c12c7a3473d7db277aa8c62a20ca024ba46fb04b",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261201T231827Z-5188.jsonl",
+     "lignes": 1771,
+     "fin": "13b1ca96ebb0954e685f5ac29db06cb3cb67bc46e0a26a2d1c2d53d808ae8d65",
+     "stop": false
+    }
+   ]
+  },
+  {
+   "jour": "20261202",
+   "clos": 44,
+   "empreinte": "498ca989a33bb0c44ffe73824ed8c48d161d485111dda249f12328dfddd9e162",
+   "ouverts": [
+    {
+     "nom": "audit-20261202T070048Z-28516.jsonl",
+     "lignes": 5308,
+     "fin": "034b5110eff8ce49d19ab945b7d9689069464ef872572e3c05563d87ede4ddee",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261202T070214Z-25208.jsonl",
+     "lignes": 17,
+     "fin": "640548324836b386190f162fca45d67a58af1d684ccf711a8fb260763a5f7ec2",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261202T125954Z-23704.jsonl",
+     "lignes": 5,
+     "fin": "98569fe2d5f0e11f12c58e7f1cd2dcb9431d7b1dba03700e7e986fc9c9e98fa5",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261202T130313Z-17852.jsonl",
+     "lignes": 3691,
+     "fin": "952f73b3eab2d4964aac574a8cf14074ecc655af10c962650c0d120abc26c129",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261202T172307Z-20156.jsonl",
+     "lignes": 11,
+     "fin": "eb5b6b230c68fd087b87b912384abfb7dfd7695f6f08bdaf989ad1feac442282",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261202T172439Z-6416.jsonl",
+     "lignes": 3220,
+     "fin": "d85e94b882e81adfc60f292a9a10c27a2280a1702ca51cf3a24e8753ecb24620",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261202T232648Z-22652.jsonl",
+     "lignes": 3,
+     "fin": "2ecac048a765c69c45941931b5f5a6091fdde42f75db1021bf9ed52ba2b0ac83",
+     "stop": false
+    }
+   ]
+  },
+  {
+   "jour": "20261203",
+   "clos": 146,
+   "empreinte": "9a580c603a4090de42abbe1ba443754f6cd8826513fd6c9697d08620a8854152",
+   "ouverts": [
+    {
+     "nom": "audit-20261203T005455Z-5388.jsonl",
+     "lignes": 1,
+     "fin": "f6eeb37f16b24543d0e92491b49338fa4aa7453e4d1006a1793f3f112c18413a",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261203T005553Z-12568.jsonl",
+     "lignes": 451,
+     "fin": "d80189ba5f2b5c34cf136318cda4b0d4948bacc97ee71e49ea7de0bbb39e96e8",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261203T082755Z-7720.jsonl",
+     "lignes": 5407,
+     "fin": "6cabc44885e89d3caba6d1e7c644404198d50da1b7d451c5d244f0d5d46af099",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261203T082935Z-5640.jsonl",
+     "lignes": 17,
+     "fin": "86743e99d2ce316e5fb8308e2c45c725129821c10f4efe4451cab2b664f08780",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261203T161540Z-22108.jsonl",
+     "lignes": 1,
+     "fin": "8d8386223faa0e67eb20c10697a1e5f60325718dc84dcfe8070adafcf22e52dc",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261203T161645Z-18860.jsonl",
+     "lignes": 5911,
+     "fin": "7d80e0de6083459b4090f19235d5347db9372eb6c38931d0f31c8e62a8131c2c",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261203T173456Z-23304.jsonl",
+     "lignes": 3,
+     "fin": "889a6f3c57d5ece1becaae3cd66a05f06c4a6f754e938147e98d94e2c134d36a",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261203T193314Z-19188.jsonl",
+     "lignes": 3,
+     "fin": "905add10d38e5c4c6f37fe15841f0d2c5b66e63bd4199ef97669db0f3e10cb76",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261203T230647Z-5820.jsonl",
+     "lignes": 3,
+     "fin": "174086edc183b3d6ddfbc959dca69c444265051fe5cd369aa3ffab51bc30f3c3",
+     "stop": false
+    }
+   ]
+  },
+  {
+   "jour": "20261204",
+   "clos": 607,
+   "empreinte": "7bf7e722f0144ecfcb7948954671c557a3d63c90d34e60641dc1d36252ee2d39",
+   "ouverts": [
+    {
+     "nom": "audit-20261204T010219Z-32512.jsonl",
+     "lignes": 1,
+     "fin": "3660155db04745b4037484536da1ab342fba8ad9b70b05662608f6c14ae58cd6",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261204T080339Z-17836.jsonl",
+     "lignes": 1693,
+     "fin": "109e61e3938297e636c77456223db5657382b54d71ba8852f6c7a24dda27b298",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261204T080525Z-21548.jsonl",
+     "lignes": 1,
+     "fin": "fe54c58765e693b77d34780e8b41ae5e9f79cc2a8f7a08584c40c98a5831daa2",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261204T103705Z-9016.jsonl",
+     "lignes": 3,
+     "fin": "9a29bcb3dece29d044a37ae6962734d2690f3839670c5e5ef1719fc81032daee",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261204T103846Z-24328.jsonl",
+     "lignes": 450,
+     "fin": "e678e879116a75285bc29a2f9ee439ee858b99150f70335a03e2c80354739fab",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261204T110812Z-4008.jsonl",
+     "lignes": 26,
+     "fin": "e31bb0792c930ec860a7ab41705402b0347a099e2aa66014b3c63b1961eb723e",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261204T111110Z-3616.jsonl",
+     "lignes": 346,
+     "fin": "f1be380a62aa4b7dc1586010c6440f6ab825809182cf5e6236c03871bdf9d810",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261204T114121Z-28060.jsonl",
+     "lignes": 1369,
+     "fin": "9712262d4f982f572fee08982e8f9d729a0516ec5297a7d0432c0ee5c89d4a9a",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261204T133201Z-9584.jsonl",
+     "lignes": 3,
+     "fin": "9390e664c1bf4cf362f634ca46538b9386fad600b3073a3f148e6c5e247f0f12",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261204T133740Z-29288.jsonl",
+     "lignes": 695,
+     "fin": "d377e4166836925cb528f3aea157fe3bcb0ccf1003e43bac92619d9476c23fd3",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261204T143641Z-21564.jsonl",
+     "lignes": 315,
+     "fin": "9da13cdf1b09ecad88881740e93fc463af53d2558af2383f954e2059f018dffc",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261204T150405Z-27180.jsonl",
+     "lignes": 948,
+     "fin": "0e675fc8b7aa8228f398bca6ec1d3074bd87984fab4d06872075a393369267c0",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261204T162854Z-27760.jsonl",
+     "lignes": 2474,
+     "fin": "e935caac7da4c917f1f9d0a520119c294c4a0d0bf0aca26473a3d634792e0bff",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261204T232021Z-12148.jsonl",
+     "lignes": 5,
+     "fin": "438250b8c8fb7af70a7c274ae90caca05660f4f7ddbb3ca5ba0b026a13ab422f",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261204T232207Z-31864.jsonl",
+     "lignes": 75,
+     "fin": "caeb2cd922f620aab980a642a9d7d7cf37f8903d140ca6eda7c7292b9d7e75b3",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261204T232728Z-32992.jsonl",
+     "lignes": 1744,
+     "fin": "705186fb71b99879ec29f036fe6c59ed80d36084053ea4260508f140749ad235",
+     "stop": false
+    }
+   ]
+  },
+  {
+   "jour": "20261205",
+   "clos": 217,
+   "empreinte": "b77e07b7593ad694ad10a9dc4e7f578e33dd01a256dd17a04fe79dd85bd253fa",
+   "ouverts": [
+    {
+     "nom": "audit-20261205T015233Z-24468.jsonl",
+     "lignes": 1,
+     "fin": "a251fd03ba7c141e9c4574662572bd81c99f280a3019fb6c5410f97d7da9b425",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261205T015437Z-22908.jsonl",
+     "lignes": 383,
+     "fin": "0aa70340cac13cab79da0edfd226b6d5faf2b71a6d32042d564b720ddcfdce53",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261205T022900Z-22288.jsonl",
+     "lignes": 1667,
+     "fin": "83378968bcd5935116a2a792b77d12508473010545bb6e74e0989d453088e500",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261205T084059Z-4948.jsonl",
+     "lignes": 983,
+     "fin": "03370d8afbb3b7109a1d5e2844c44172da23f32e67385288a4a8f18998865dda",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261205T084206Z-26152.jsonl",
+     "lignes": 3,
+     "fin": "49aa70838fed1a45b00b10df6e8f2bd400a2fce8768fe36b4013da35b5feca46",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261205T100618Z-12656.jsonl",
+     "lignes": 2420,
+     "fin": "67a492f13fac68d942363b682c24686556d8a0b99f528f4acee1f7f40bda9a90",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261205T100703Z-25964.jsonl",
+     "lignes": 1,
+     "fin": "496faa53a0e5ec268abc641039f96eb0fc4177eb79f790ec27f5571145f21441",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261205T132956Z-17084.jsonl",
+     "lignes": 3,
+     "fin": "2fc34823cc5fcab380a30406fa4652e3a32e3d83605c62a6bd8839f6871623bf",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261205T133132Z-10960.jsonl",
+     "lignes": 6425,
+     "fin": "15b602a84c729532901196a49d14c2d59f1ed6bc2f5d3c4a6fb0465c94f7b3a5",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261205T212719Z-24392.jsonl",
+     "lignes": 1,
+     "fin": "539830a9cb5abf7a70bc987e1d620f35c2e6b93f1f62866e11ef7f414b8e050b",
+     "stop": false
+    }
+   ]
+  },
+  {
+   "jour": "20261206",
+   "clos": 456,
+   "empreinte": "00a4f67d7558acec70035ea740dd28d470c5c07b27b83de96ee2a1a8a2adf460",
+   "ouverts": [
+    {
+     "nom": "audit-20261206T000418Z-20256.jsonl",
+     "lignes": 7996,
+     "fin": "2310d4a7a892226ee4a2ad0e21fa314d11408c6e4cf80281f4de6ecf145eba7a",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261206T005431Z-4192.jsonl",
+     "lignes": 496,
+     "fin": "f53a913dc31c2515d782e92657fc57c390e41588be20b82d0bfdbeff4845439f",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261206T082816Z-33652.jsonl",
+     "lignes": 2,
+     "fin": "aaf935e9521b5d0ccb7faa852f4de2bb93b5f1b4dde5840b36f4fd96aa631fdf",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261206T191848Z-16108.jsonl",
+     "lignes": 1,
+     "fin": "839e10b58b58b608d19cb2cb5b8d9dce4bdddbc4d075d60c193d4698a1c36746",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261206T191954Z-14088.jsonl",
+     "lignes": 3517,
+     "fin": "962696c85bd4a8e443605dbe46f4d47f58d601bc97422afc02eab3b5b4ff0e2a",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261206T192247Z-24080.jsonl",
+     "lignes": 558,
+     "fin": "d5a9e8833ca606fe87eed1358f86b08f147607957cd9db26d2d9b9ce0500ad68",
+     "stop": false
+    }
+   ]
+  },
+  {
+   "jour": "20261207",
+   "clos": 103,
+   "empreinte": "356ce170c8711a83170b94491ab232a121f62ef9db4bb4c85a2d2a98914703a4",
+   "ouverts": [
+    {
+     "nom": "audit-20261207T010000Z-25332.jsonl",
+     "lignes": 4482,
+     "fin": "7d05bb217c86a8a7b2854eee3ca0557bbe3b4e128d8efc8d31518baf5f0d439c",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261207T010202Z-15736.jsonl",
+     "lignes": 1,
+     "fin": "5a3600558808a1f34f2f6be18bf528cfbeca41774c3a7600e2f6f885921b980f",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261207T063635Z-13460.jsonl",
+     "lignes": 1,
+     "fin": "b70ca3127c2873be78d9db4b00ebc6d57a7b49d34e7c80822542f7d4c96b36be",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261207T120129Z-13696.jsonl",
+     "lignes": 1,
+     "fin": "4917a107c4ca2a284e9dabd9ae23582e2496573c6cd15109a3255f26fa1a501b",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261207T120401Z-33212.jsonl",
+     "lignes": 2151,
+     "fin": "f38576ee00d16444d6b7b249b1225586057b0e964e036b3822ad60eae2dcfefb",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261207T145620Z-15023.jsonl",
+     "lignes": 49,
+     "fin": "48d2319d05f6be2ff4fd6c710b990bcc11d0f2a125c96855dd5dde60d3e4319b",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261207T150844Z-4.jsonl",
+     "lignes": 7,
+     "fin": "9cc875b7f13d107775425b4c52a0c726fccbaf441e4766252e42cc101a9d8f49",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261207T151045Z-4.jsonl",
+     "lignes": 5,
+     "fin": "a8318def5fdc5894578466e49014845dbcfc5a0643eec0f5d44453b871bc0b16",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261207T151148Z-4.jsonl",
+     "lignes": 7,
+     "fin": "9e933ddc6dfbc1154abb15acd36cab052a8c5db6726caf5fd27d954fa41bcc41",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261207T151349Z-4.jsonl",
+     "lignes": 31,
+     "fin": "5202f6f7dd5a3455bd9933e753e6b67d1ff606459101bc38456b94956a10f245",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261207T152408Z-17.jsonl",
+     "lignes": 3,
+     "fin": "470980453dc4b35cd8bc2074d0e5de2e92153252ead9ba54575aad1d5a7af321",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261207T152634Z-4.jsonl",
+     "lignes": 49,
+     "fin": "a007822667bf4940143c16bdc02380d9986a5019ee212ac8267b80359ce88dcb",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261207T154050Z-4.jsonl",
+     "lignes": 335,
+     "fin": "5152f5b73764e5b07455f8fee4b6b622617ece10d81e0a25f4bbb3ec4580d676",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261207T154548Z-27272.jsonl",
+     "lignes": 5,
+     "fin": "17aa777aaa6ee1e58e50add82fdf105e2622bba30d49c1b03181c6ad972e5ccc",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261207T154857Z-24068.jsonl",
+     "lignes": 2974,
+     "fin": "125a8a54c3d6905c868ed4a13c86327c968f3410302d4bb0b706b16ef81b7815",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261207T173843Z-4.jsonl",
+     "lignes": 1445,
+     "fin": "2c346012a8602b6520367ee3111856492b9f4b474f2777dc8dfc3fdb0ae13ff1",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261207T205040Z-19220.jsonl",
+     "lignes": 1,
+     "fin": "6eacd944908529d33ca4e478011f615a80c61863d54bdf3008dc54e666aea604",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261207T205306Z-27308.jsonl",
+     "lignes": 2783,
+     "fin": "361afa1ffee0e5f01ba470e7ead8087ca4cea85d9e8b471d2e83b872f3a3fdff",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261207T235000Z-4.jsonl",
+     "lignes": 2351,
+     "fin": "cbe157919a5a6c24287de97c6450e680b0ee0a61898c016894ca428e325261c0",
+     "stop": false
+    }
+   ]
+  },
+  {
+   "jour": "20261208",
+   "clos": 0,
+   "empreinte": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+   "ouverts": [
+    {
+     "nom": "audit-20261208T092208Z-4988.jsonl",
+     "lignes": 4468,
+     "fin": "7e53f5e17db608f469ae88d63b24733cdf675bec6a2b6538b024eaea3d807db2",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261208T092346Z-25120.jsonl",
+     "lignes": 4,
+     "fin": "ec57d154813e4c332406c741e3efd06b31b1d5e51200addf116cb963672f4d2a",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261208T100009Z-5.jsonl",
+     "lignes": 489,
+     "fin": "aa93d444993b54b8634a3874febc777842583ba1976d671282af8dddff7c14ad",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261208T101922Z-4.jsonl",
+     "lignes": 1,
+     "fin": "39b1b9687bd817b601f12b4fb1b583ccc614edee68f500162dab253f5e08bbbc",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261208T120513Z-4.jsonl",
+     "lignes": 105,
+     "fin": "6867fb9a7c11deef704ecbe2d128e4b73d7e997491b51a67f0420d6ff37b32a7",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261208T120515Z-18.jsonl",
+     "lignes": 1,
+     "fin": "2a7b8ed5e4ec1bca35fb472aa4b46110fb37b77ca09d8af5c9734ad0fbc2dc55",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261208T123206Z-4.jsonl",
+     "lignes": 63,
+     "fin": "ea421a56c2de02a815fa96b8a3eb7a1b93ca920cd1e93c736b9734337e12c6c2",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261208T123207Z-4.jsonl",
+     "lignes": 1,
+     "fin": "25e813d55bd2d1371c97bd45bdf8566e93199b12bd4afcfa6574e7354f1f6ef1",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261208T124112Z-4.jsonl",
+     "lignes": 101,
+     "fin": "5af1f7964ffc4708e36f06c1f82ab0a2f809b1ba8df260b2e9675fab5f4bdc5a",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261208T125214Z-4.jsonl",
+     "lignes": 53,
+     "fin": "d8671160974656dda1c8f1f7b2faab4941a7f317b6140143851f8bab96f03471",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261208T125216Z-18.jsonl",
+     "lignes": 1,
+     "fin": "2396a2a80aff4474325ba1c7f026ff737cd661430efd6b90cae74e57b48e11f0",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261208T125827Z-4.jsonl",
+     "lignes": 594,
+     "fin": "2fcb79aaa7b71854ef8c7a77bd40de15b201e73f21a36527bcb681a1cee3d8e0",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261208T125828Z-20.jsonl",
+     "lignes": 1,
+     "fin": "35555a308cf4809a759bf5082b86914524dfc624ca50d2eab1e0f2acab497f41",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261208T134609Z-4.jsonl",
+     "lignes": 1,
+     "fin": "b689808831f97fc201a1ff02c0eb93297e353ad9a8eb60eed7e7029c86e10005",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261208T144156Z-19.jsonl",
+     "lignes": 1,
+     "fin": "7e121004847cef9350e27b65d2bdda13682bcf416cffb19c7d4ac293ea6b3c8b",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261208T152933Z-4.jsonl",
+     "lignes": 309,
+     "fin": "d2c7344e73bc73637aea558570671dd9c372abf71a845a350f240ecb49a42331",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261208T163750Z-17.jsonl",
+     "lignes": 5,
+     "fin": "ca2ea110d0bc42d48e9fda5a6fac764480867399127800cd3435531e1dcf8c2d",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261208T163836Z-4.jsonl",
+     "lignes": 37,
+     "fin": "5c99eed6626268921860edce95adc9bd955bb648d226325359e76fe6fe853ac0",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261208T164612Z-4.jsonl",
+     "lignes": 337,
+     "fin": "0b553be6b15404c47854ec243079a54b991177b12d6aed16a5193f140d0dbb5d",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261208T170328Z-30552.jsonl",
+     "lignes": 479,
+     "fin": "053b9e4ee839dd95381a2ba314f0281fca936e8ca0c85ba09231634e9059955d",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261208T174251Z-31804.jsonl",
+     "lignes": 1,
+     "fin": "7f425bfbdca7a59d10a9a0cd3c7516e762f0c156ccaff4e04489e5ad1348e800",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261208T180145Z-4.jsonl",
+     "lignes": 251,
+     "fin": "c950e2cce5dedcab6aa5eb758b1a1acbb5ec92cc2937f37468be5a2404fd2e94",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261208T180148Z-16.jsonl",
+     "lignes": 1,
+     "fin": "f831788fd5f7509017f5cbbf5fd5d6f1809ee0486b93e4e66c69c8312572d5c1",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261208T183059Z-26880.jsonl",
+     "lignes": 1,
+     "fin": "4b4b689b55021a566d172ea9cc259b2e5cbee8977b506b6eade250bafa7109b5",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261208T185946Z-4.jsonl",
+     "lignes": 127,
+     "fin": "fb637ad648836d2f7833bc0d089865daf8ce691a609d31f24322cf3374351ef3",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261208T185948Z-4.jsonl",
+     "lignes": 1,
+     "fin": "2788ca4a502adfd82f6aff4926a6bfb5cb773141ac4e69a41444effb82072501",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261208T192712Z-4.jsonl",
+     "lignes": 1,
+     "fin": "1e241fde8d2b5fd87e3ce947d2053ce80c44ec677eee8123fc3c7a07c0799295",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261208T192713Z-4.jsonl",
+     "lignes": 3965,
+     "fin": "f32ccab4e65260d62827edee76aae68df6c73748fb0ee34356bc623bf084e1ed",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261208T193944Z-4.jsonl",
+     "lignes": 1,
+     "fin": "9498ff10d774d2940284c1c9a40f5ed82ba3ea794ef0a1a9d996e3812f68580b",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261208T193947Z-4.jsonl",
+     "lignes": 1,
+     "fin": "e74de97e5325386b619a91f2292bb38b9ba381ff4e752e0775def40b45d70343",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261208T194014Z-4.jsonl",
+     "lignes": 1,
+     "fin": "d14622c004c501c5eef5bf144d900b063ca6a21d3dd899def33131c028e589b6",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261208T195327Z-4.jsonl",
+     "lignes": 1,
+     "fin": "dcd9b968e2a9402488089cc0bb457df5123991ed5449e5236a1f0ad7f2a61f30",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261208T201852Z-4.jsonl",
+     "lignes": 1,
+     "fin": "9ce60893e7d467fd3c4d6ba03fde9f23fae5632aef245272d8b838804af7f8d7",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261208T221319Z-4.jsonl",
+     "lignes": 1,
+     "fin": "c05e7e2d169b1af03bf1f178bec53961e711ee1c66087c9cc3bc6a4ef6ae83a7",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261208T222213Z-4.jsonl",
+     "lignes": 1,
+     "fin": "eeeec1b6ecd002cec3f64f62fff9676c7c8f500262cfd22464112d67ada65378",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261208T222752Z-4.jsonl",
+     "lignes": 1,
+     "fin": "d3be64a4c0fd6163c31b08ceae61bbf3c01f33990c5df08e2b410bfb217f5ccc",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261208T223247Z-4.jsonl",
+     "lignes": 1,
+     "fin": "8579ad9e0c87bd405b2df6a89acd17ba2ee16ff4aa39bc11a233fb70380c8b10",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261208T230328Z-4.jsonl",
+     "lignes": 1,
+     "fin": "a72aa9311d48247e6553aa4cbdb62e5233e260d1a7d8fe6226cc967b97e5d247",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261208T230623Z-4.jsonl",
+     "lignes": 1,
+     "fin": "0729d32900190c77e249f234c374d044ca0d1f17837c216210ef41a49a8a166e",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261208T231047Z-17.jsonl",
+     "lignes": 1,
+     "fin": "e858b6826c4d4eca30d4335d6c680255beb4a65b3ed4c8ca7962e919fbc00500",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261208T232813Z-4.jsonl",
+     "lignes": 1,
+     "fin": "0cb4c79f29702bc4226410c0408cdc07bab80d00cd7e7d55f44cb53add1b1596",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261208T233354Z-4.jsonl",
+     "lignes": 1,
+     "fin": "085fcfcf401a2197b0d79b117e12c6e97bf578057571b256d673152fb5573e5f",
+     "stop": false
+    }
+   ]
+  },
+  {
+   "jour": "20261209",
+   "clos": 4,
+   "empreinte": "f53f3e0d271d4beeada64ad091c60793c617b6ab1f05b1119ef2c0f1e69fe5c1",
+   "ouverts": [
+    {
+     "nom": "audit-20261209T060018Z-4.jsonl",
+     "lignes": 1,
+     "fin": "d65d6f145e941908721778df6cbdf109c733178af7b7689dc866f536c200f054",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T072157Z-4.jsonl",
+     "lignes": 1,
+     "fin": "7062de9e96d7df67ccb5415405b9cc9ebcbb48c0d793fa24ad220043f77b0afb",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T072753Z-17.jsonl",
+     "lignes": 87,
+     "fin": "bbecb8ca38119e9c61897e45dc34b4b986198d2111213a1370e8f163e21813cc",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T072755Z-20.jsonl",
+     "lignes": 1,
+     "fin": "4e5378e275c60d8586bd28cda72cbf9bc28a3fc278523d99b5e0f478b250e33a",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T073156Z-20.jsonl",
+     "lignes": 3,
+     "fin": "1a15c8c6fa38aacb22db226ab4a32a132956c8c45ca17f099b2dde1caf1064bc",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T073325Z-4.jsonl",
+     "lignes": 6951,
+     "fin": "c88dc3a44d5471879477f64ca70930223dc3725b9cefa8e554a2fa2fe280c49f",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T084521Z-19.jsonl",
+     "lignes": 1,
+     "fin": "e6b374bb4c3549607039c8bcf001011ff3616442aef929e264e8affc0e68565d",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T125408Z-4.jsonl",
+     "lignes": 1,
+     "fin": "65f0f8c954bf86f55ca1c43d5818d3881beb10a1cade3aa084a06bfe3946a356",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T140611Z-4.jsonl",
+     "lignes": 299,
+     "fin": "1c2caa246c30a48b1a5843231ae614fceb5c7af2ae3d5d1770c24309998aaa45",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T141714Z-4.jsonl",
+     "lignes": 295,
+     "fin": "5e8ae0eb9174644adc8574340a8134c515991a597732289d575bc009b646d637",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T142644Z-4.jsonl",
+     "lignes": 179,
+     "fin": "b6fbdc4a2d7dd2fb1830602324b17b100acc59ac5e772b1bbc41de1e46fa2d45",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T143338Z-4.jsonl",
+     "lignes": 819,
+     "fin": "f526be2271fc8aaa0ff3d2ae6c0e4fc0c1e5b34f9237bd3111e95bce00f7e9d7",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T143637Z-4.jsonl",
+     "lignes": 1,
+     "fin": "a5159490cbe5866fcb85520ddd2bcc80a60486421272f6b890b3a7dc89e0bf07",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T145405Z-4.jsonl",
+     "lignes": 344,
+     "fin": "b758a5340f287cce5d80784d6f202757e06101f0b67456819eb3de5039a7632f",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T145939Z-4.jsonl",
+     "lignes": 253,
+     "fin": "c53ace982810d51749bd468b4d0f59915636477a71f3fa3389ff81f6189c0eaf",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T150924Z-4.jsonl",
+     "lignes": 351,
+     "fin": "42fe4eb8a0c23e4530f1cf33b62014b1ff5d821f2b14e25b1c7659e5f97355bb",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T152129Z-4.jsonl",
+     "lignes": 215,
+     "fin": "e93b3891132add87226c49af56ad07fb158dc59e2dec6cbc7858bec8f124a5c3",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T152859Z-4.jsonl",
+     "lignes": 139,
+     "fin": "cbe1c279ecbffc2a54eabb63c673cb013b52df3e5e904882ec1849de7924fb23",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T153334Z-4.jsonl",
+     "lignes": 109,
+     "fin": "ee66123c0e0e5f35d8203d5f6ff25cb60debffd3f2fe16fd989044c793c2ce62",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T153728Z-4.jsonl",
+     "lignes": 69,
+     "fin": "23299c546aca9d20654c29ab9949df011ce52d3f166621ba9adb22026bd574fc",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T154016Z-4.jsonl",
+     "lignes": 33,
+     "fin": "420de0ac4d7dcc2a9b875d2a94a6f1b3fee7498101ce238f814ece59b601fe24",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T154058Z-4.jsonl",
+     "lignes": 6730,
+     "fin": "55397b70ac0cbe1bc2b5d1931e675ba7ddcc4e42eba78dd0dd2401f4c1f4cdd3",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T193052Z-4.jsonl",
+     "lignes": 4347,
+     "fin": "8d01481c3855e8ac220af488a53e1d35d8ce8bf6ac6339628fca87f1c23e4491",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T220620Z-4.jsonl",
+     "lignes": 1077,
+     "fin": "9bbc5337021fdc0293c41d81341a3bca6f0d7fd2d64c06a0f49c7e6ac90434ed",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T223923Z-4.jsonl",
+     "lignes": 1883,
+     "fin": "9916db851561a8bf8b31c16e17337aa3ce2213e0e49e470d9ace6727afdfca3d",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T232318Z-137358.jsonl",
+     "lignes": 3,
+     "fin": "61c6b2aa1c573c3061ce3fc0986869c15235a150b5ac544ab7198d6d94745856",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T232341Z-137677.jsonl",
+     "lignes": 3,
+     "fin": "656a27f873ee3f24eda6aa3c4c3192f4daeb5f7da02b11cb375971b7f09db2ac",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T232341Z-137680.jsonl",
+     "lignes": 3,
+     "fin": "23505d9f78c4f257a640ffeccc4a5bd3044aff742f434a8fefb79a46ebaaaac7",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T232341Z-137723.jsonl",
+     "lignes": 3,
+     "fin": "a5622b8ab07f33fe13b89be6389eb17c019d76ac4ddce4a840da612003ee6824",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T232354Z-138111.jsonl",
+     "lignes": 3,
+     "fin": "eddabd2ad880dc07dba205ca1f8b79d04286e049819e294ff5d1df0ca014a70d",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T232354Z-138147.jsonl",
+     "lignes": 3,
+     "fin": "c097236d932a0856619965966995f28743b85df8567faea776f3e5f4fc434a26",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T232354Z-138180.jsonl",
+     "lignes": 3,
+     "fin": "04a981481e6ab5ed8fe1ce2a57f55ca243bfa8d6f4f0a228c755499a354685ba",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T232406Z-138682.jsonl",
+     "lignes": 3,
+     "fin": "5555f8d13a942839d58163843fc29d84d87fcdf1d6cc045607311ea82b35fb44",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T232407Z-138748.jsonl",
+     "lignes": 3,
+     "fin": "d0ca7bbf7174ba6c88f739581c094ab90370576b1083837b83a04e9418234484",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T232407Z-138788.jsonl",
+     "lignes": 5,
+     "fin": "fdddca9511a59985d4dd3abd1d46b40ca0fc2418c2582bb10aa1c45395647412",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T232418Z-139301.jsonl",
+     "lignes": 3,
+     "fin": "cb5e76ea6da757fa019ee6642abde1f0fe82401f2e9d89709bb27e70fc82dbab",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T232419Z-139319.jsonl",
+     "lignes": 3,
+     "fin": "27dee5051e32d5b39734a10efe486d8a4344bb420bb2de7c7e792d890b336958",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T232424Z-139493.jsonl",
+     "lignes": 3,
+     "fin": "eb6b8803557740c4e7be7a958dc094ccf4fa435c15c36f3a8cb3c6c21e2f1f32",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T232431Z-139678.jsonl",
+     "lignes": 3,
+     "fin": "ed4a5643a3514fa7dda76f82dfea645241e173da33440c8e74a9332eba03e9ea",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T232431Z-139699.jsonl",
+     "lignes": 3,
+     "fin": "2d38b48d3f5411fadc1f446b5ba97143c8352d493c70fdb6aa6dea63db2cf42d",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T232436Z-139871.jsonl",
+     "lignes": 3,
+     "fin": "d2cc6aa3ad24693d40b914b0b3acaa33a7242b8f4ae18903188e9b3bef81e535",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T232443Z-140015.jsonl",
+     "lignes": 5,
+     "fin": "478dfdb469d5a8cf1dca8ecb7a9178617d2a8d4ce84c3f0356f8fe56962541a4",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T232443Z-140049.jsonl",
+     "lignes": 3,
+     "fin": "ed4b953b7d59fcb82b13c63036acb01c5ec6d80a2de9bd1e5defe560c1669715",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T232447Z-140192.jsonl",
+     "lignes": 3,
+     "fin": "a3e320903de07ac34239980db130d15c464e842103e2e969089db90489c21979",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T232455Z-140374.jsonl",
+     "lignes": 3,
+     "fin": "5d2a351148fce115bba1589b4be205430a1b76122a5b9d2a0465a3a59aec9144",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T232459Z-140491.jsonl",
+     "lignes": 3,
+     "fin": "003607afe9910f6365f8b1a10556b9e3423ff6e107f442f41a36411ecbc6d69b",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T232501Z-140549.jsonl",
+     "lignes": 3,
+     "fin": "05b65476374cd512d018ea31316bbda8163ab5204b2d6fd56b0a1061473e24ad",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T232507Z-140711.jsonl",
+     "lignes": 3,
+     "fin": "9588fcb5139c757cf959bdea62565a51669387408253cddaebf9fd65912653ec",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T232510Z-140847.jsonl",
+     "lignes": 3,
+     "fin": "d7b6d753f72553877620bc679415d09335a89cf80e4b97c96a9ec34515faa19f",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T232513Z-140922.jsonl",
+     "lignes": 3,
+     "fin": "05c6282bb03838ba7967cffc518f2fe739806fd7426bdc0f3c7feec78dc30b62",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T232516Z-141077.jsonl",
+     "lignes": 3,
+     "fin": "b2d77901ed61b308a6afe1d29b06903b5ba50f5070a467b0200d13846a5c6b01",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T232520Z-141204.jsonl",
+     "lignes": 3,
+     "fin": "50898c62cb25e0fd85511f6600d5fd77ee3b096e0e8c172cf428a23e734ebe97",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T232523Z-141300.jsonl",
+     "lignes": 3,
+     "fin": "2611c2dcef7a072ea928e5b293ba631b0516093fd390c58447cdddc6799c03d0",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T232526Z-141424.jsonl",
+     "lignes": 3,
+     "fin": "edb5cc27ebf69cf3da5b61450b6f101882919079d2b158933d915878d4f8264d",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T232530Z-141522.jsonl",
+     "lignes": 3,
+     "fin": "53dc01e657d7520e30e10b7f322d6cf32fcc814ab9f1f351dd226dca30e5d652",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T232534Z-141697.jsonl",
+     "lignes": 3,
+     "fin": "eec6abe47adfd00da1a14a4435c5ffbc49a9d65260307a3bf9b5bdafc999f796",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T232538Z-141799.jsonl",
+     "lignes": 3,
+     "fin": "716a0f92890bc44801d86081bed75477404c62ccb9001b3825e9e92ad6e795eb",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T232542Z-141898.jsonl",
+     "lignes": 3,
+     "fin": "f32b1681aab393dfc4fad44c5cc43169c18c56b99b433c1793accde1cd8bf717",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T232546Z-142047.jsonl",
+     "lignes": 3,
+     "fin": "78926c9acaea339a8e94b21f4c8c6f27d929d3d9bc509444b4d4a7c1252f9bb3",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T232551Z-142192.jsonl",
+     "lignes": 3,
+     "fin": "9b3edb45847b148fd1aabaa9b67ff80b3ae6a0b89ed9bfeb0e52160c58d32ab7",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T232553Z-142282.jsonl",
+     "lignes": 3,
+     "fin": "28d2ce52c78e87bfeb2658f18435b87bc96fe8486d7daa68d925a09112a86301",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T232558Z-142441.jsonl",
+     "lignes": 3,
+     "fin": "c22a04ec9d5699dea640b1dc6b1bca31f045a4d4f012314025519b317f03158e",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T232603Z-142584.jsonl",
+     "lignes": 3,
+     "fin": "db9e6f00357f94d324705eeaa9c3082f27d941e2616f0b7a051cebec746a4640",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T232605Z-142641.jsonl",
+     "lignes": 5,
+     "fin": "7b456f121d1a195b1d5a418d4106afdd440a7ca5f1611887537c09a81748ae54",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T232613Z-142882.jsonl",
+     "lignes": 3,
+     "fin": "8d53ee9c1ec7a6766a4457b82cd4abfe582bc98591daa04d4974ed602f9d52c6",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T232614Z-142957.jsonl",
+     "lignes": 3,
+     "fin": "78b7ec6424663552f487c5e0378506b097df7e77f3a3938760dc044883a0529f",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T232623Z-143197.jsonl",
+     "lignes": 3,
+     "fin": "6197448a4a55f766b1b49c50cf41548812aa32518c7c18ec8de62570105c9cf1",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T232625Z-143274.jsonl",
+     "lignes": 5,
+     "fin": "e22829021ef37c937da8a556cfdae29bf11f7153bd06a5afa14eda6a2bce0145",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T232627Z-143368.jsonl",
+     "lignes": 3,
+     "fin": "3a3a01ff268cada661c206bb556b2be77502bc0ee4ab0c76c296e52daa0230e8",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T232636Z-143590.jsonl",
+     "lignes": 3,
+     "fin": "b530693b5c2fc9f3d2b3e5b24e608d644325755ef3be6bb75353fc3952b50875",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T232641Z-143730.jsonl",
+     "lignes": 3,
+     "fin": "c7a24b5c47c5e029e29880d6227040e304a568b16aa22e7b1d741a5ee46b0e1b",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T232642Z-143770.jsonl",
+     "lignes": 3,
+     "fin": "a23166f4403b76a6cfd66cc86e910a3590cbf276777a4a976208df81a5bfa5d5",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T232647Z-143936.jsonl",
+     "lignes": 3,
+     "fin": "ebe01c1ec925c62be0c60556ecf0de0907793b7d3c3deea9c1baf486bd42073f",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T232654Z-144110.jsonl",
+     "lignes": 3,
+     "fin": "a6457e0183effedfa6de449f7d919a27523b8c5bb0dd79154c81a870dda99925",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T232655Z-144183.jsonl",
+     "lignes": 3,
+     "fin": "819123349ea0999173b86655a42e23200867ec26137e0e0fae4e27f3b4a75623",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T232700Z-144331.jsonl",
+     "lignes": 7,
+     "fin": "a3689ab41db560150b9d2b3f816716e4ea32ea08d8d0dab10515770c7eae8a23",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T232705Z-144487.jsonl",
+     "lignes": 7,
+     "fin": "55e47ae131c7f51e20a12e9509e6e4ecf686ea84fa85d6c47e8cb25505d97659",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T232707Z-144523.jsonl",
+     "lignes": 3,
+     "fin": "06821a3b98fa73aa61c6d91b373eb772c355a3cf7857614221cdc971ec4c8e0c",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T232719Z-144784.jsonl",
+     "lignes": 3,
+     "fin": "ba840c2cc52cb1100fc5fc066f01be526ed5fb99899d754abce5ee4d55f65461",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T232721Z-144855.jsonl",
+     "lignes": 5,
+     "fin": "a804b73b0b6ea9b387077b08d16a7d4803ce2b45cabdea3d3cb0c15586c6c904",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T232727Z-145020.jsonl",
+     "lignes": 5,
+     "fin": "5e282f3e207000306642e44792ea875704468075879e97449f8fa87592615327",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T232731Z-145175.jsonl",
+     "lignes": 3,
+     "fin": "d214181bdfc923e8499d8b8f685b0514e33c47f51c28f1d1ba4d0b1b5702a2c3",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T232738Z-145322.jsonl",
+     "lignes": 11,
+     "fin": "982e8d02776f22536bc8c65a80273f42aa93a2319166a55cd2d98e0dd4a58200",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T232738Z-145360.jsonl",
+     "lignes": 3,
+     "fin": "a5849ab969efaa00da93cc26006099a7d8c6d7d1297674ad29f16490051c1c7e",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T232742Z-145512.jsonl",
+     "lignes": 3,
+     "fin": "2344c2152102a545633aa88ccd3bd3ea3d5fb43934f4e41813616a7f67f0f21f",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T232750Z-145686.jsonl",
+     "lignes": 3,
+     "fin": "2289939d0ad630c9b913b3b4e7870229091281402dbb9992eb9f265cafba3ce6",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T232754Z-145819.jsonl",
+     "lignes": 13,
+     "fin": "51b9ead8104c8378292a095c513e75cf98a33226db7984d5f17275229026bc9f",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T232803Z-146015.jsonl",
+     "lignes": 3,
+     "fin": "46d2116ae4ce4614e227952c49312c2ef4d2199895bbffe41ec1d4ab092f0f46",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T232806Z-146140.jsonl",
+     "lignes": 3,
+     "fin": "be86ff25a49c0aeb421e48d53c836f0b0911d8496d40a8ef7c41a967b83999b2",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T232814Z-146300.jsonl",
+     "lignes": 3,
+     "fin": "99246d30128d75921ea329f6b31c80e858fd432d02c278d9850965092b5cf044",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T232819Z-146430.jsonl",
+     "lignes": 5,
+     "fin": "09a7e92df3a3102d43c8ac404d09646c3be3c551d7a2104eede4b9396da91437",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T232825Z-146579.jsonl",
+     "lignes": 5,
+     "fin": "fc8662417f309d8c728deedaa5aaa8bcb576858888a99e4900563008d7cc18c2",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T232830Z-146691.jsonl",
+     "lignes": 3,
+     "fin": "4b11736eaaf2e722a4f1f058db770ac224a90767c8670bf62504c66fd6575d4e",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T232834Z-146816.jsonl",
+     "lignes": 3,
+     "fin": "76211c78d718261e1948e654a3016b3de9c47eb5d5a263e30ccd154881a58b3e",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T232841Z-146996.jsonl",
+     "lignes": 5,
+     "fin": "0cc7f0a8eb108e1dd2024d99017d625fcc1c7eddaad58960cb1d70ba2e2c3992",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T232844Z-147097.jsonl",
+     "lignes": 3,
+     "fin": "28bc32a021392467b38f9361b73323080fb5c402fa421ac8710924f70fb9c529",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T232845Z-147173.jsonl",
+     "lignes": 11,
+     "fin": "fa8b75883465fbf778e685651f9586001bd1851d9380446146dfba58e1a5a80d",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T232855Z-147409.jsonl",
+     "lignes": 11,
+     "fin": "1047d944cf57c0b87e6e8fbebaf5e92f93ddc541237bdc2d29b0d8eedac642f2",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T232905Z-147623.jsonl",
+     "lignes": 9,
+     "fin": "ec2915c25cfdb97e32512aab91a776511e234ea7be47f43f5e424ffcdca0fbed",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T232913Z-147782.jsonl",
+     "lignes": 11,
+     "fin": "9e9b85c7be0232645085a6097d01ca4b0a5477159a4506a70a390683892f248d",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T232917Z-147884.jsonl",
+     "lignes": 9,
+     "fin": "559c8c47070d68957fcf2428b86661b2c65a839582baafadcc9ffcad1cb24508",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T232924Z-148065.jsonl",
+     "lignes": 11,
+     "fin": "293d8c2149cc31a41d189ff964315bce64729c36aba63bc2a40c0aa6e56df106",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T232932Z-148253.jsonl",
+     "lignes": 9,
+     "fin": "15df29f3e1e0afa6c5c1a8213c05c3d404b477bc0e0a5b859162630dc79cf073",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T232934Z-148308.jsonl",
+     "lignes": 9,
+     "fin": "be6ced557a33d9dd0937f333d7c09d110c03a25bd2ce33650df0d5b8ef541ade",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T232941Z-148534.jsonl",
+     "lignes": 15,
+     "fin": "343b1466aef23e1151616fe6c3f745f196977765754568af050d8d295f6086aa",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T232949Z-148689.jsonl",
+     "lignes": 9,
+     "fin": "fca33199010d47986d6f371c2bb44b283619f66db54be648fc61673a52f92af8",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T232951Z-148757.jsonl",
+     "lignes": 13,
+     "fin": "44a5a2a4d39f6c52fa050d05c042da796972462de1d3053ca574fe60449a8a7d",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T233002Z-148969.jsonl",
+     "lignes": 7,
+     "fin": "4486cf36d35a18439b99f5ba0360d2e76081dd602e10d6d709647504b5ef3610",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T233005Z-149078.jsonl",
+     "lignes": 9,
+     "fin": "a5a418889b9719d7c12cfb6eda3df3f9b135eeee18de086088aacc0a4a4b71f8",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T233009Z-149179.jsonl",
+     "lignes": 3,
+     "fin": "928d70d182eed651604d5fe88f5d1760c7b09bea6edcc9f233f53b2bc1c8a2f3",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T233016Z-149328.jsonl",
+     "lignes": 3,
+     "fin": "62d1a7f662789b2c2832bab131738f885c5f04bfe661e7996e01dcc5da2a3f2b",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T233018Z-149388.jsonl",
+     "lignes": 3,
+     "fin": "5f49ddf06d9f912593a27c47ed68be6a04ec85f120f8b0fb6a7d5450fe939bbc",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T233023Z-149536.jsonl",
+     "lignes": 3,
+     "fin": "28b75120a2597156b3f2abf20921306f4cf3aeb4f5df456f9e5f9a1736d1fe4f",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T233025Z-149614.jsonl",
+     "lignes": 3,
+     "fin": "59e75036ff3aee66ff6a45b09972665a3f6aaa2cf839ed1ac794fee44f2729e9",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T233040Z-149974.jsonl",
+     "lignes": 3,
+     "fin": "ab28a107b17669df54a86878b1578ca29c4d3aa5f22fcb9495a99b40bac4c8a1",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T233040Z-149979.jsonl",
+     "lignes": 3,
+     "fin": "1dfdf31eafb63fdda91fc0dba7d14b13e4157855898577d4d39ffdb8fcd1b3c0",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T233040Z-149985.jsonl",
+     "lignes": 3,
+     "fin": "a453a2e7cfb56ba16b9db58eb7954f9de6e382b20dad2790dd40be58dc257d18",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T233050Z-150220.jsonl",
+     "lignes": 3,
+     "fin": "3d003dc124742f205cb7cc5661cf66a29d9b3f8e3253cc29bbacd1d8bc7b4e74",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T233050Z-150260.jsonl",
+     "lignes": 3,
+     "fin": "275712444e82e793d74489d2e1095cb64ef3b11ca8ec5f080e838b3ea1d43a9f",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T233051Z-150302.jsonl",
+     "lignes": 3,
+     "fin": "fb7400d7494c4b5ae1b3ab1311e85bda0a0e982bd67feccbdd58afa0586d5eea",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T233059Z-150546.jsonl",
+     "lignes": 3,
+     "fin": "68a3d9be0bbae6766469e33253ef114a082cdff311acd8f4138852fb43c0da1c",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T233100Z-150598.jsonl",
+     "lignes": 3,
+     "fin": "2460ee0e4fb57fcde832ecbe6c2409ae7f5ae00b3c043c6149afbb33e0a3c948",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T233100Z-150633.jsonl",
+     "lignes": 5,
+     "fin": "5757fd5fefee0a7e56d0ab394ae38f285e925d7a4def92c58d5bce444c7c53e8",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T233109Z-150870.jsonl",
+     "lignes": 3,
+     "fin": "ed402f63068a72e8b8dd5d6406df71e95dfd701e8f72b2d40484be9949e2ccad",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T233109Z-150904.jsonl",
+     "lignes": 3,
+     "fin": "67c242b869b01ab70986dacbdf90732b31282681c0734e82dd22d7ed6ec5b7c2",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T233112Z-151012.jsonl",
+     "lignes": 3,
+     "fin": "512975582425e38943455348c2bc2b86ba277a61199be2dcc14dd4199804452b",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T233118Z-151165.jsonl",
+     "lignes": 3,
+     "fin": "7c4f258a4ead502dc925f833f565ebf70f8d6709c23f09e220a72bb778a48151",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T233118Z-151206.jsonl",
+     "lignes": 7,
+     "fin": "3d7ea5990511e96211b74d0e7f810597672936da1f95f1d7549d772a47c4420b",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T233121Z-151300.jsonl",
+     "lignes": 3,
+     "fin": "a2430830a09886e892a9c9fa0bc775ee801e3c66676258d633083162aa2e4382",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T233127Z-151526.jsonl",
+     "lignes": 5,
+     "fin": "fd5128703c44ce8314b083a523dec292c1ab815121472ee370b89d0f2904ecd2",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T233130Z-151610.jsonl",
+     "lignes": 5,
+     "fin": "ee33d130e2f61fb5af77e28cb921ef2034a3742a1822978dcd5cbe51211b81f6",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T233135Z-151754.jsonl",
+     "lignes": 3,
+     "fin": "e1513a3aceed69ce9c1fb6c7d9746d3ff6e27400e6845774ab77a5e388e95b89",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T233139Z-151857.jsonl",
+     "lignes": 3,
+     "fin": "3eef9f0fb7845c052493f1ff4f80decfd23e17deb75d1c709dd74ae4ebc7fab5",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T233142Z-151938.jsonl",
+     "lignes": 3,
+     "fin": "be1bf1e7547e21028c006f417190dbaa725c39403b14014aef066a22bc8e09f9",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T233144Z-152020.jsonl",
+     "lignes": 3,
+     "fin": "315efee2c00313e96b9a904098ad455c253e1ea07d38870e966accba0ca2c7d4",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T233149Z-152174.jsonl",
+     "lignes": 3,
+     "fin": "c220848d9f33a3b68dcf72b7cf852b04c3d116b78f1c2845f334da0eb1f30513",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T233151Z-152256.jsonl",
+     "lignes": 3,
+     "fin": "20f9c0f5ae138633096bc9a475e4074a49906909baf03314d2507442d31aa30d",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T233153Z-152326.jsonl",
+     "lignes": 3,
+     "fin": "454cd18a3b9c0ebff583a24221a4af0ef547a184a15d554eb158b1dde96bdf8b",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T233158Z-152488.jsonl",
+     "lignes": 3,
+     "fin": "a4cdb026a056f11846906f399add63c02a3c0070491c75235c5d2ce0b487d650",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T233200Z-152572.jsonl",
+     "lignes": 3,
+     "fin": "f603ebc37ef3695379ae06df429e95920f25c11979f9e3a74a72ab37ad984bb1",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T233203Z-152664.jsonl",
+     "lignes": 3,
+     "fin": "95dc6ed839149d2caee215f66cf78a420e11b5d319c451ab559d86b48fae9ea6",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T233207Z-152807.jsonl",
+     "lignes": 3,
+     "fin": "1acb0da8d808c18cbce230e8f7faf1ac572f8e811e308c95967b1532412a9bcc",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T233209Z-152879.jsonl",
+     "lignes": 3,
+     "fin": "cb9bba69c52d42de6f8a3e7b5c53f1c9fbf283c5d37757d23c9a913acd2dcc91",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T233212Z-152998.jsonl",
+     "lignes": 3,
+     "fin": "350b0e94794ade0b1f980c9b82c0ec941ac54e3809ecefd89f067210aa34053b",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T233216Z-153121.jsonl",
+     "lignes": 3,
+     "fin": "249c1f93eb98de3a60abf58e905f883ea73ef0318121c011e703d25d8046409d",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T233218Z-153190.jsonl",
+     "lignes": 3,
+     "fin": "c8cd41bab8dffcf73e763effd03ffb9eea28dd5cbcccdee4e081b780700cbdd1",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T233221Z-153329.jsonl",
+     "lignes": 3,
+     "fin": "24eaf93f01ad1e81050f4fb6953af53f4df6cb83f29e54c14f5d3fcf81c2632e",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T233225Z-153436.jsonl",
+     "lignes": 3,
+     "fin": "bf0a0d8f32805561b962d7220cfcdcde30d31fb6b789e15dd37490c5067b6c4b",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T233228Z-153546.jsonl",
+     "lignes": 3,
+     "fin": "4b2d965eb6ce1926af0cec662184ac4840007e96b71595d5ad8966cc69860b9f",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T233230Z-153635.jsonl",
+     "lignes": 3,
+     "fin": "e247e03af93a7abb8a17416f0aad677f99ec5e39d58cb3b16e496a33e0fdcddb",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T233235Z-153779.jsonl",
+     "lignes": 3,
+     "fin": "48ea91b4f5030d98928dfacbb0c472d943609090320924e92a7805c6a0ca495d",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T233237Z-153877.jsonl",
+     "lignes": 7,
+     "fin": "733394be5f081f756549328f3cab33a5843973b5e44a04a9c58eccf315ba1080",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T233242Z-154001.jsonl",
+     "lignes": 3,
+     "fin": "de7657125942c12a42219ed2046ac973743656afcaf2fb34bdbc2258db50d7de",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T233246Z-154104.jsonl",
+     "lignes": 3,
+     "fin": "00a06db0c3aa407634448249a232bd31a53421d4c0e3ee4d0188e04b383b0f5a",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T233252Z-154237.jsonl",
+     "lignes": 3,
+     "fin": "3b9f295291696153646da80ac5cd930863652cc0bf205fcf283dea2d666c00a7",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T233256Z-154344.jsonl",
+     "lignes": 3,
+     "fin": "38d599760c8dc15877eb4921b82cf1477f4c2e9ac8eba79c210be64b972f1c2b",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T233256Z-154381.jsonl",
+     "lignes": 3,
+     "fin": "582d2faaa16b57564855357f8072afab7c5564c0a83305e49202344041428cf6",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T233302Z-154545.jsonl",
+     "lignes": 3,
+     "fin": "df96ab89c314a3d1cf6326d38c4f119d61630a38e4587a61c34ac12a0bf984b1",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T233306Z-154663.jsonl",
+     "lignes": 3,
+     "fin": "c7c7bba8fd298577ae7358bad46e3e565f0f947fedb3f0236c417ada54fa3f7d",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T233307Z-154710.jsonl",
+     "lignes": 3,
+     "fin": "e6fb9a47deac2a90557986c0c655cd9b7d0a5da931d102fba644732726269c76",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T233311Z-154858.jsonl",
+     "lignes": 3,
+     "fin": "45a3e611acc996614702f7784dfd31b7a9dad7e9fb174d2098d6babdef4ce926",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T233315Z-154982.jsonl",
+     "lignes": 3,
+     "fin": "3a917bca3bff4a853255c49382e2f90dc95179d52f8327cc54a4a8150fb227f7",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T233317Z-155040.jsonl",
+     "lignes": 3,
+     "fin": "78b89cca0b150b8ada17da8599eeb16cfb92257e19707a35b52bc015ba0f4a6b",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T233321Z-155182.jsonl",
+     "lignes": 3,
+     "fin": "91e173c928533bddeb5fbad7a10d06d9434bd85a57b95e23d3306bc44025faf9",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T233325Z-155293.jsonl",
+     "lignes": 7,
+     "fin": "3c7e97a0262bfd74097bea7dcd0c5b172d246cabe39cc31a3a4d94ba17be8790",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T233326Z-155342.jsonl",
+     "lignes": 3,
+     "fin": "85622f578b01a795b09ee6cc61de8b1e97393ccd9dd231d78acd0c7817fcdbe0",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T233335Z-155577.jsonl",
+     "lignes": 3,
+     "fin": "49b96793f6bd03839bfd929af9d7395faa361cdccd4ca9c7f1e5409d5694ffdf",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T233335Z-155624.jsonl",
+     "lignes": 7,
+     "fin": "3d7074f08ad39e3efaafea396b0c1fbca8fd227d8d8b59f52a4ffab4ecd9a4fe",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T233342Z-155813.jsonl",
+     "lignes": 3,
+     "fin": "42da5b0eeb6bce172a24728c4a85dfffeb02a5f971dce517b2c6a02b7735288f",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T233344Z-155874.jsonl",
+     "lignes": 5,
+     "fin": "12abdbb42876cb73cc0ebd49cb189746259f5d1ad1ee0e030811f9d12dbb9bbd",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T233351Z-156018.jsonl",
+     "lignes": 17,
+     "fin": "2de175a00689d26f5de0d863ca655bad1b9924f9be3169a5465ba755b19a173e",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T233351Z-156073.jsonl",
+     "lignes": 3,
+     "fin": "a02d102fe27836e2d51f23b1a2b57af6d6282d63fde4a94305222752ad9c0ab1",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T233358Z-156256.jsonl",
+     "lignes": 3,
+     "fin": "4ee397f4e4ed8d8f7cb70441033fc90ccee4ca60689209ae5aa84cf6d1d84a6a",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T233400Z-156326.jsonl",
+     "lignes": 3,
+     "fin": "fb41a22ccf1a4d7886065b019b4a36325baec5a734596625896b5a9239b7f2de",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T233408Z-156504.jsonl",
+     "lignes": 9,
+     "fin": "8581bf70f03df8f6de28784c44d5620b21c14afcf551457fad91d772509c686e",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T233410Z-156557.jsonl",
+     "lignes": 3,
+     "fin": "65f18653ee1440d9a883a2fba7fe649378d7548907a083308cde1ca8f976733b",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T233413Z-156676.jsonl",
+     "lignes": 3,
+     "fin": "437c72eb3cfce7b6bc50d0ff7310bbe24b8c77c5f54ccfc18ff84a9edf87a6a3",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T233419Z-156810.jsonl",
+     "lignes": 3,
+     "fin": "4ff45687b5ecf8ed122d8fb4387b9e42754672cb0cb93f5dd2d2003b474e04a9",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T233424Z-156929.jsonl",
+     "lignes": 7,
+     "fin": "e348be5ea344dca164b1d77bd7330fda70285c57d004898c3be2ceab4e6e184a",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T233426Z-157014.jsonl",
+     "lignes": 7,
+     "fin": "3426ed3f6ae6dc4ebd7d942b4c1f56ab22f68ffef04c23ec14928fbc960fcb07",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T233428Z-157085.jsonl",
+     "lignes": 3,
+     "fin": "719aded5e8731a924661e771b33ad98841b8136cec78bd1a7eed5ba8c4a1d6ec",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T233437Z-157330.jsonl",
+     "lignes": 3,
+     "fin": "835407082ac3b31bebfe6b5f5ad18bbf67b73e51c3d827d2eb84c9cbba001ba8",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T233438Z-157373.jsonl",
+     "lignes": 5,
+     "fin": "322c1d59cedcaad39dcb8e52c62484a7cfa4643b274efd8823450c29b60a7455",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T233443Z-157640.jsonl",
+     "lignes": 3,
+     "fin": "cafc96bc3a1c54702d1b2207c29fa72e455a44283b0a2232fb4891e4608f2f85",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T233448Z-157789.jsonl",
+     "lignes": 11,
+     "fin": "fc1f9b46f2d9a082c24145a6871e51bafd719d199c62d3dcb9c351302ff4121d",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T233453Z-157914.jsonl",
+     "lignes": 9,
+     "fin": "d07a82d88482c13ca1c34876ce808bcda056dff168d3d395bdb3b7f9478f299a",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T233456Z-158027.jsonl",
+     "lignes": 5,
+     "fin": "75fb9d89a93ff4fdb60b7d1fbac68d2d6e8025b4171c5e667203f115fbc104cf",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T233509Z-158218.jsonl",
+     "lignes": 9,
+     "fin": "fe0f94715a719952da110bf95019a77d9c1e9dee55247f211998b38c9fd5dfd6",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T233509Z-158274.jsonl",
+     "lignes": 7,
+     "fin": "0a8fc5fbc5f4be9c012ab1168500960a82584ec150ebf8977dd8088d17481203",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T233511Z-158347.jsonl",
+     "lignes": 11,
+     "fin": "b2a96b52a511f8d1c77d52a33470d6a7c7d0931267a18f544dd4f9223884188c",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T233524Z-158608.jsonl",
+     "lignes": 7,
+     "fin": "3f961f16df0f7fc923febcfe4ea3c84a67247bbbc8003034976c5e0457681891",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T233525Z-158649.jsonl",
+     "lignes": 9,
+     "fin": "0bd7d5accf43d4224136c867827ffff276f6d8eadab337b4e0a1c00dcc1d6445",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T233528Z-158752.jsonl",
+     "lignes": 15,
+     "fin": "e8599cb4f5ad7eb68abf81a41938d4338f5f396012c13f99f7426867a57b8132",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T233540Z-159021.jsonl",
+     "lignes": 7,
+     "fin": "a4fed4cb08bc281955626c829fa6bd51a842d4b72ae803e1ac0b9a9a85dd0093",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T233543Z-159110.jsonl",
+     "lignes": 9,
+     "fin": "32a2c233700f68c2e57a1fc095300f99a95b5c6d173198a35aab3f985f260ca6",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T233547Z-159220.jsonl",
+     "lignes": 7,
+     "fin": "1a095271a66bcddda742539c86703b7a33a8309dfaf56c75891310ccd11681dc",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T233555Z-159371.jsonl",
+     "lignes": 19,
+     "fin": "8ed18b4dc2abfb3e017cd1b5c690276960b835c4b0ce401fd0d9bb78d88e75b6",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T233601Z-159498.jsonl",
+     "lignes": 3,
+     "fin": "0ac80cc4013430276b16298fbc69bbd463a3bb2b896855b877c4d528ca41a660",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T233602Z-159543.jsonl",
+     "lignes": 3,
+     "fin": "a96ce6853a6e3b919bc804178f544deb6f16c7c699009e7f6032f512758cd529",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T233610Z-159738.jsonl",
+     "lignes": 3,
+     "fin": "93892e1e569284ff61648fe3c75e8a654c0da09e0739f914b79268638bd6e5c8",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T233611Z-159780.jsonl",
+     "lignes": 3,
+     "fin": "985328e8f2290074c08a3698f736921edaad27e63f05770450f600442699c67d",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T233618Z-159973.jsonl",
+     "lignes": 3,
+     "fin": "bbe000c192192fef8b798e3741fde988cd50d5cb7a71a74862bd4f5fcdf9ed44",
+     "stop": false
+    },
+    {
+     "nom": "audit-20261209T234330Z-4.jsonl",
+     "lignes": 6350,
+     "fin": "b0f59c6babf424912b15cae95977b23409fa7708441ac8dfceec0c9a4f9f01c8",
+     "stop": false
+    }
+   ]
+  }
+ ],
+ "empreinte": "b58c9f5e5206e0108de790a2750a964e672349cae99ab38d443a890c7fac2025"
+}
